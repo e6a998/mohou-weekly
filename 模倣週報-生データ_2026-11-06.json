@@ -1,0 +1,2772 @@
+{
+ "title": "模倣週報 生データ",
+ "week": {
+  "start": "2026-10-28",
+  "end": "2026-11-03"
+ },
+ "generated_at": "2026-11-06T18:04:00+09:00",
+ "compiled_note": "2026-11-08に生成時の作業ファイルから遡って編纂。当時の取得は対象週＋前7日の範囲（旧仕様）だったため、songsには対象週の45曲のみを収録した。",
+ "songs": [
+  {
+   "id": 10110,
+   "authors": [
+    {
+     "id": 2731,
+     "name": "午前零時ヲ御知ラセ致シマス。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/OntEOwhyKSY"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "それ以上でも以下でもない、夜星と散るための花",
+   "lyrics": "迎合を拒んで、\n帰る言葉も無い儘。\n欠けた他愛、落つ日照り。\n秒針は何処を指す？\n\n夢を呉れた星は彼方、\n日陰から微睡んで。\n暦を数えた分だけ、\n人を恨み、人を愛した。\n\nそれ故に泣いていた。\n只晴れた雲と夢を齧る、\n心象と忘れた空模様。\n\n君の澄んだ目にダリアが映った、\n薫る風と耳を撫でて。",
+   "post_time": "2026-10-31T11:30:35.000249+09:00",
+   "upload_time": "2026-10-29T00:30:11+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 5339,
+   "like": 162,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15119,
+   "authors": [
+    {
+     "id": 3569,
+     "name": "堕天使マヨネーズ*Vtuber"
+    }
+   ],
+   "url": [
+    "https://youtu.be/AU6oXB4EvPo"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "すべあな音源で最終鬼畜妹フランドール・S",
+   "lyrics": "",
+   "post_time": "2026-10-31T18:06:24.025027+09:00",
+   "upload_time": "2026-10-29T01:12:32+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 106,
+   "like": 6,
+   "category": "arrange",
+   "imitates": []
+  },
+  {
+   "id": 15120,
+   "authors": [
+    {
+     "id": 3569,
+     "name": "堕天使マヨネーズ*Vtuber"
+    }
+   ],
+   "url": [
+    "https://youtu.be/EBEdMHUYkyY"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "すべあな音源で最終鬼畜妹フランドール・S  #shorts",
+   "lyrics": "",
+   "post_time": "2026-10-31T18:06:24.049562+09:00",
+   "upload_time": "2026-10-29T01:13:56+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 462,
+   "like": 8,
+   "category": "arrange",
+   "imitates": []
+  },
+  {
+   "id": 10114,
+   "authors": [
+    {
+     "id": 2742,
+     "name": "全部滅茶苦茶やんけ終わった😭。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/ponp-o0wvGI"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "模索01",
+   "lyrics": "",
+   "post_time": "2026-10-30T18:32:52.902962+09:00",
+   "upload_time": "2026-10-29T08:05:39+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": true,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 641,
+   "like": 6,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15213,
+   "authors": [
+    {
+     "id": 3756,
+     "name": "掃除用具置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/xmGUslRff1E"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "🧹(short)",
+   "lyrics": "暗闇の中\n取り残されていた、\nとても怖じ気づいていました、\n飲み込まれてしまいそうだった。\n\n一人で歩みを止めぬまま、\n隙間を抑えた。\n芭蕉は既に割れていた、\n疾うに　割れていたんだ。\n\n\nひとつだけ落とした、\n大切な物を。\n掌から滑り落ちた、\n自惚れを認めやしなかった！\n\nひとりで隙間を埋めていた、\n芭蕉が割れていた。\n虚ろを描いた傘の中、\n全てあの子の所為です。",
+   "post_time": "2026-11-04T00:43:49.908998+09:00",
+   "upload_time": "2026-10-29T17:21:11+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 113,
+   "like": 3,
+   "category": "song",
+   "imitates": [
+    2
+   ]
+  },
+  {
+   "id": 15161,
+   "authors": [
+    {
+     "id": 3746,
+     "name": "全て魔王の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/mk9oPz7JloM"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "ぼちゅ",
+   "lyrics": "「遊ぼう」と言うと、\n「何故？」と問われるだろう。\n又「馬鹿」と言うと、\n「死ね」と罵られるだろう。\nこだまでしょうか？\nいいえでしょうか？\n誰の所為でもないのでしょうか？\n気持ちの悪い\n人の子等は、\n全てあなたの所為です。",
+   "post_time": "2026-11-02T08:40:23.819538+09:00",
+   "upload_time": "2026-10-29T19:52:22+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 76,
+   "like": 2,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15121,
+   "authors": [
+    {
+     "id": 2729,
+     "name": "そこで間違えてました。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/sdF3ReCfeao"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "⧓",
+   "lyrics": "夜雨に光る、\n双葉を伝う風花に、\n名も無い声が、抉る姿は、\n細雪の様でした。\n\n綺麗事に溢れ、\n歯車は錆びていました。\n電池の蓋は、\n壊れてますか？\n見るのも怖いままです。\n\n烟る月に、乞い願うのは、\n変わらぬ事、変えてみたくて。\n腐る耳で己を問う愚者達は、\nそこで間違えてました。\n\n\n夜風が靡く。\n葉は既に、枯れていました\nよく見えなくて、\n手を伸ばしても、\n骨に当たるだけでした。\n\n自ら招いてた、\n慚愧と眠る宵闇は、\n言葉が朽ちた。\n身体は溶けた。\nあと少しで別れでしょう。\n\n烟る月に、乞い願うのは、\n変わらぬ事、変えてみたくて\n腐る耳で己を問う愚者達は、\nそこで間違えてました。\n\n\n烟る月に、乞い願うのは、\n変わらぬ事、変えてみたくて\n腐る耳で、己を問う愚者達は、\nそこで間違えてました。",
+   "post_time": "2026-10-31T20:28:35.055015+09:00",
+   "upload_time": "2026-10-29T22:59:55+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 294,
+   "like": 24,
+   "category": "song",
+   "imitates": [
+    5
+   ]
+  },
+  {
+   "id": 15164,
+   "authors": [
+    {
+     "id": 3734,
+     "name": "この先は行き止まりです。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/kFghPIAh7vo"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "■■についての報告",
+   "lyrics": "",
+   "post_time": "2026-11-01T19:31:14.953262+09:00",
+   "upload_time": "2026-10-31T01:30:10+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 65,
+   "like": 7,
+   "category": "notice",
+   "imitates": []
+  },
+  {
+   "id": 15165,
+   "authors": [
+    {
+     "id": 1209,
+     "name": "全て苛虐な所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/Xra-AJCBrCw"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "にっぽん昔ばなし（アニメソング）[arrange]",
+   "lyrics": "",
+   "post_time": "2026-11-01T19:31:14.977288+09:00",
+   "upload_time": "2026-10-31T04:46:09+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 342,
+   "like": 0,
+   "category": "arrange",
+   "imitates": []
+  },
+  {
+   "id": 10128,
+   "authors": [
+    {
+     "id": 2742,
+     "name": "全部滅茶苦茶やんけ終わった😭。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/_L2Vcx5LgV4"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "⏎ arrange",
+   "lyrics": "",
+   "post_time": "2026-10-31T18:06:24.075734+09:00",
+   "upload_time": "2026-10-31T11:53:46+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": true,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 117,
+   "like": 1,
+   "category": "arrange",
+   "imitates": [
+    10095
+   ]
+  },
+  {
+   "id": 15129,
+   "authors": [
+    {
+     "id": 3737,
+     "name": "user name 1119"
+    }
+   ],
+   "url": [
+    "https://youtu.be/fb8njw3bBjI"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "Tape1.mp4",
+   "lyrics": "",
+   "post_time": "2026-11-02T09:19:23.314386+09:00",
+   "upload_time": "2026-10-31T14:00:11+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": true,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 53,
+   "like": 2,
+   "category": "song",
+   "imitates": [
+    1
+   ]
+  },
+  {
+   "id": 10130,
+   "authors": [
+    {
+     "id": 2607,
+     "name": "subetekakonoseidesu"
+    }
+   ],
+   "url": [
+    "https://youtu.be/oDxtNcQFba8"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "7200bph",
+   "lyrics": "赱らずな杦の木が吊ってあって奩と\n迩いと廾するが扠ればいいですが\n夬ける┌┬┬┬または畧める莟\n釮いな葈┴┴┴┘\n抦つ抦たれつの溷れる緜ねる\nテキスト褊く˚‧:.｡. .｡.:‧˚熈らぐことを識らず\n檮か髞ぶ偲ぶるテラス\n福祉とが訷\n\n\n阨がったチラシだけ浹し功を奏し\n橆れば榑の掴の水垢濡らす\n栫ぎませんがブラシはタグ\ntagアセンブラ\n\nき、づ、か、う、\nあ、て、が、う、\nう、か、が、う、\nあ、じ、わ、う、\nみ、ま、も、る、\nし、わ、け、る、\nた、し、な、む、\nう、る、お、う、\nき、づ、か、う、\nあ、て、が、う、\nう、か、が、う、\nあ、じ、わ、う、\nみ、ま、も、る、\nし、わ、け、る、\nた、し、な、む、\nう、る、お、う、\n\n\n酖けている―ー＝動詞＝ー―だけ連なる量子掛け\nなにかを踏めば耜起き上がる気候\n押さえた鼡と言語学\n常緑酵母\n掻き毟ったら赤くはなります\n形り升釣れる情報からの譲歩\n輹にぶら上がる下\n椈が緑に」」」」\n\nき、づ、か、う、\nあ、て、が、う、\nう、か、が、う、\nあ、じ、わ、う、\nみ、ま、も、る、\nし、わ、け、る、\nた、し、な、む、\nう、る、お、う、\nき、づ、か、う、\nあ、て、が、う、\nう、か、が、う、\nあ、じ、わ、う、\nみ、ま、も、る、\nし、わ、け、る、\nた、し、な、む、\nう、る、お、う、\nき、づ、か、う、\nあ、て、が、う、\nう、か、が、う、\nあ、じ、わ、う、\nみ、ま、も、る、\nし、わ、け、る、\nた、し、な、む、\nう、る、お、う、",
+   "post_time": "2026-11-01T04:50:08.051396+09:00",
+   "upload_time": "2026-10-31T15:09:19+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": true,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 1859,
+   "like": 0,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15166,
+   "authors": [
+    {
+     "id": 1209,
+     "name": "全て苛虐な所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/P78KM1nQSTI"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "7200bph[instrumental]",
+   "lyrics": "",
+   "post_time": "2026-11-01T19:31:15.000207+09:00",
+   "upload_time": "2026-10-31T15:20:04+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 136,
+   "like": 0,
+   "category": "offv",
+   "imitates": []
+  },
+  {
+   "id": 15123,
+   "authors": [
+    {
+     "id": 2738,
+     "name": "全て怏々の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/_4-yp2WcBVU"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "⮸",
+   "lyrics": "イケメンMUR\nやりますねぇ？\n𥁕\nMURイケメン　スギ\nだね\nそうだよ\n\n鏡の中に君が見えた気がした。\n揺れた世界の真ん中\n立ち尽くした。",
+   "post_time": "2026-10-31T20:48:20.725148+09:00",
+   "upload_time": "2026-10-31T20:00:09+09:00",
+   "is_original": false,
+   "is_joke": true,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 168,
+   "like": 9,
+   "category": "song",
+   "imitates": [
+    6191
+   ]
+  },
+  {
+   "id": 15128,
+   "authors": [
+    {
+     "id": 3736,
+     "name": "栗鼠に化けていたのです。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/SQcdKDn65FE"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "鮓",
+   "lyrics": "雨に濡れた身体を\nカッターでぶっ刺していくの\nどうでもいいけど\n何時も通りでいいから\n死ぬのを辞めないで\n繰り返して\n繰り返してよ\n\n感傷だけを言いかけて\n殺してゆく\n嫌なことをしているのは\nどうしようか\n繰り返す人生は\nどんなに気持ちの悪いものだろう\n生きるのがやっとで苦しい",
+   "post_time": "2026-11-01T00:39:01.881822+09:00",
+   "upload_time": "2026-10-31T20:00:15+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 390,
+   "like": 3,
+   "category": "song",
+   "imitates": [
+    2
+   ]
+  },
+  {
+   "id": 15167,
+   "authors": [
+    {
+     "id": 2688,
+     "name": "全て生きていた私の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/26G4gI3NVX0"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "非仮定",
+   "lyrics": "消えた過去から、\n窕を眺め。\n意図が無いから、\n僻みを謳う。\n\n鏡の世界は、\n杉が生い茂る。\nファイルが毀れた、\nだから逃げたんだ。\n\n白亜塗られ、\n幕は開かず仕舞いで、\n沈む瀞と、\n恋焦がれる詩。\n正誤は今、\n幕が灰燼と化して、\n歪みを這う、\n刃が抉る。\n\n鏡の世界は、\n杉が生い茂る。\nファイルが毀れた、\nだから逃げたんだ。\n\n白亜塗られ、\n幕は開かず仕舞いで、\n沈む瀞と、\n恋焦がれる詩。\n正誤は今、\n幕が灰燼と化して、\n歪みを這う、\n刃が抉る。",
+   "post_time": "2026-11-02T08:31:14.334931+09:00",
+   "upload_time": "2026-10-31T21:00:09+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 69,
+   "like": 2,
+   "category": "song",
+   "imitates": [
+    164
+   ]
+  },
+  {
+   "id": 15141,
+   "authors": [
+    {
+     "id": 253,
+     "name": "すしたべゲームズ"
+    }
+   ],
+   "url": [
+    "https://youtu.be/ZmBatev-sfk"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "⏎　すしたべゲームズRemix",
+   "lyrics": "",
+   "post_time": "2026-11-01T08:31:13.524606+09:00",
+   "upload_time": "2026-10-31T21:36:21+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 45,
+   "like": 4,
+   "category": "arrange",
+   "imitates": [
+    10095
+   ]
+  },
+  {
+   "id": 15133,
+   "authors": [
+    {
+     "id": 1786,
+     "name": "全て希望の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/7GcdO_9AN4o"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "アレンジしました。",
+   "lyrics": "何も知らない歓声が、\n表面を覆っていく。\n針の囁きに狂い出した、\n雨粒に頭を抱え。\n\nひらり、はらり、舞い飛ぶ蝶は、\n我侭に自責を続けている。\n もっと！もっと！壊したりない。\n全て悪意の所為です。\n\n見上げた空は既に暗くて、\n光線が此方を指す。\n砕けたラピスラズリの破片の先、\n水の音がした。\n\n意気阻喪の藁人形が、\n独りでに歩き、\nふしだらな火種の元となる、\n全てわたしの所為です。\n\n蒼蠅驥尾の千利休の、\n肥大化する自己顕示欲は、\nどんなに嫌われたとしても、\nもう止まらないのでした。\n東加古川のとある町の何処か、\nいつか羽ばたく(漢字不明)虫が、\n今日生まれたら、\nすぐ死にました、\n蝶々に成れなかった、\n全てかまたの所為です。",
+   "post_time": "2026-11-01T11:58:30.710196+09:00",
+   "upload_time": "2026-10-31T21:45:05+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 775,
+   "like": 56,
+   "category": "medley",
+   "imitates": [
+    61,
+    201,
+    421,
+    1270,
+    9703,
+    10034,
+    13353
+   ]
+  },
+  {
+   "id": 15136,
+   "authors": [
+    {
+     "id": 1864,
+     "name": "全て虞美の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/yevsbBitmek"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "プラィア",
+   "lyrics": "貴方は跪いて、\n不透明な棺に零す、\n静かな弔い。\n裏返った歌声の、\n返辞はもう、\n訊けないのですね。\n考えた事も無いのですが、\n贖罪迫る、\nその戒律が。\n始めから私を見ていた様で、\nその仔羊に許しを与えた。\n\n幾許の続きに、\n濁った世界に生まれ、\nそしてまた眠る。\n救われる為の言葉、\n助けを求めるその旋律。\n知らない事も在るのですが、\n悠然沈む、\nあの夕の陽を、\n最後まで見つめてしまった事、\nあの十字架に背を向けていた事。\n\n継ぎ接ぎだらけの皮膚から、\n懐かしい声が聞こえる、\n独り静かに土を被せて、\n冷えた手は握っておくから。\n継ぎ接ぎだらけの皮膚から、\n懐かしい声が聞こえる、\n独り静かに土を被せて、\n目印は建てておくからね。",
+   "post_time": "2026-10-31T22:31:54.486271+09:00",
+   "upload_time": "2026-10-31T22:00:10+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 2752,
+   "like": 126,
+   "category": "song",
+   "imitates": [
+    9
+   ]
+  },
+  {
+   "id": 15137,
+   "authors": [
+    {
+     "id": 1864,
+     "name": "全て虞美の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/iSreT2M6FUw"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "宴宴宴",
+   "lyrics": "丘に聳える屋敷の中、\n給仕熟す小間使いが、\n主の眠る更けた夜に、\n忍ぶ兇手を捜していた。\n屋敷猟する破落戸は、\n眠る目途の頸を狙う、\n装束に隠した刄と、\n足音消す　虎視眈々と。\n\n月明かり差す長い廊下の\n静寂毀つ不粋な連中が、\n土足で踏み込んで\n来ました。\n\n緋色の葩を散らし躍る、\n宵の香に舞う木之葉の如く。\n随分晩い御客ですね、\n手厚く饗して差上げましょう。\n華麗なモノは毒があると、\n囁く声を聞き逃しては、\n飛んで火に入る蟲の様です、\n悔い改めろ。\n罪深き咎人よ。\n\n\n\n或る夜妙な嫌気がして、\n燭台の傍　月を見ていた、\n仄暗い空から産まれた、\n赤黒い物を視ていました。\nそれは此方を目掛け飛んだ、\n翼の生えた傀儡達が、\n金切り声を叫びながら、\nぞろりぞろり近づきました。\n\n目玉の取れた五重のそれは、\n陰と陽をただ操りながら、\n眠る無辜の民を\n啄むのでした。\n\n\n\n己が名を知らぬ孤児は、\n空の記憶の上を擦った、\n確かな足跡残る街を、\n遠く見つめていました。\n\n緋色の葩を散らし躍る、\n宵の香に舞う木之葉の如く。\n自棄に醜い御客ですね、\n直ちに楽にして差上げましょう。\n華麗なモノは毒があると、\n囁く声を聞き逃しては、\n飛んで火に入る蟲の様です、\n意識なき人形よ。",
+   "post_time": "2026-11-01T08:14:34.364093+09:00",
+   "upload_time": "2026-10-31T22:15:10+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 3282,
+   "like": 132,
+   "category": "song",
+   "imitates": [
+    11
+   ]
+  },
+  {
+   "id": 15144,
+   "authors": [
+    {
+     "id": 2454,
+     "name": "全てあなたの行為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/3hGsifpSNaA"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "█",
+   "lyrics": "携帯ゲームの画面から、\n何かが溢れ出し、\n外側に漏れ出さぬよう、\n抑え込もうと手で鬱いだが、\nもう手遅れのようでした、\n手に穴が空きました。\nそれを誰かに見られて、\n私は隠すことも出来ず。\n疑心暗鬼に陥って、\n戻れ亡くなりました。\n\n戯れに書いた雨傘は、\nひとりでに溶け始め、\n黒く染めた顔の裏側、\n涙に溺れてました。\n\n\n甘い水をひとくち含み、\n幻覚を見ました。\nそれがとても心地よくて、\nもう一度味わおうとしたら、\nもう井戸は枯れてしまって、\n二度と飲めなくなった。\n腕から滴り落ちる、\n嫌な思い出とトラウマが、\n拭い取っても溢れ出し、\n辺りが赤く染まる。\n\n黒に染めた顔の裏側、\nひとりでに溶け始め、\n戯れに書いた雨傘は、\n全てあなたの行為です。\n\n\n黒に染めた顔の裏側、\nひとりでに溶け始め、\n戯れに書いた雨傘は、\n全て███の行為です。\n\n沢山の人の目が、\n此方を睨んでいたのか。",
+   "post_time": "2026-11-01T10:11:05.887992+09:00",
+   "upload_time": "2026-10-31T23:00:10+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 2077,
+   "like": 69,
+   "category": "song",
+   "imitates": [
+    5
+   ]
+  },
+  {
+   "id": 10129,
+   "authors": [
+    {
+     "id": 2700,
+     "name": "全てあの子のために。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/4X69fS0yR-Q"
+   ],
+   "imitateds": [
+    15235
+   ],
+   "prush": null,
+   "title": "暮鐘[short]",
+   "lyrics": "夕暮れに染まる教室、\n黒板に残る数式、\n誰もいない廊下には、\n秒針の音だけが響く。\n夕闇に消える渡り廊下、\n風にほどけた掲示物、\n花瓶に挿された枯れた花、\n閉じた扉に灯るくれない。\n間違いを繰り返し！\n\n泡沫の夢に終止符を、\n君と交わした約束さえ、\n散りゆく花の夢に沈みゆけば、\n淡雪のように消える。",
+   "post_time": "2026-10-31T14:55:42.868182+09:00",
+   "upload_time": "2026-11-01T00:00:10+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 99,
+   "like": 5,
+   "category": "song",
+   "imitates": [
+    7
+   ]
+  },
+  {
+   "id": 15145,
+   "authors": [
+    {
+     "id": 666,
+     "name": "全て行方の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/Tmd7G6iDJ20"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "奔星",
+   "lyrics": "冷たい手と手繋げられなくて、\n夕刻を踏切の音が切り裂いてゆく、\n帰りの電車のマドから覗く、\n茜色の空に呼びかけられた。\n\n感覚も霞む方へ\n誘い込む二本の針は、\n崩れた路地裏の先で動きを止めていました。\n\n薄れるささめき、\n口籠るエトランゼ、\n八重葎の陰、\n狭間に芽吹くその言の葉には、\n決して応えること叶わないのです。\n\n\n何時かの温度思い出せなくて、\n薄明が指先をすり抜けた。\n\n薄れるささめき、\n口籠るエトランゼ、\n八重葎の陰、\n狭間に芽吹くその言の葉に、\n不確かな懺悔、\n戻らぬままの中枢、\n蔑む禍の果て、\n波間に揺らぐその光にさえ、\n何度願ったとて届かないのです。",
+   "post_time": "2026-11-01T09:00:02.026322+09:00",
+   "upload_time": "2026-11-01T00:00:10+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 1027,
+   "like": 53,
+   "category": "song",
+   "imitates": [
+    13
+   ]
+  },
+  {
+   "id": 15223,
+   "authors": [
+    {
+     "id": 3762,
+     "name": "全てあなたの欲です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/wMJJ0DJQYk0"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "なんで。",
+   "lyrics": "",
+   "post_time": "2026-11-04T17:12:57.382672+09:00",
+   "upload_time": "2026-11-01T00:00:39+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 34,
+   "like": 0,
+   "category": "notice",
+   "imitates": []
+  },
+  {
+   "id": 15139,
+   "authors": [
+    {
+     "id": 2513,
+     "name": "仝て貴方の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/vB98618Ims8"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "寒空",
+   "lyrics": "屹度　先の未来は、\n変わらず蒼く、\n錆びることはないのでしょう。\nまた会える陽射しは、\n黄金をして、\n褪せず変わらず、\n輝くでしょう。\n\n目にする蒼さを、\n眺めて吸い込みたい。\n茜の差す道\n二人で行こうか？\n帰路の中　手を合わせて、\n歩く冬道では、\n弾ける笑顔が、\n雪の様に光るでしょう。\n\n\n多分　日の沈まぬ、\n白夜の街は、\nずっと空が白むでしょう。\nきっと　そこは寒くて、\n手も悴む\n様な空気が、\n肺を満たす。\n\n双眸煌く、\n星空浮かぶ街で、\n見知らぬ蒼さを、\n何処かに隠した。\n滑らかに映し出す、\n湿った外套で、\n人知れずにのたうった、\n仝て貴方の所為です。\n\n何処で見失ったのでしょう？\n呆れる程迄に、\n美しかった。\nですが、\nもう夜が明けるのは、\nもう近く、\n別れが近づきました。\n\n新たな夜明けが\n来るのを待っています。\n願いを託した、\n虚実を抱きしめ。\n離別の寂しさは\nもう疾っくに無くなったよ。\nまたと会える日は、\nいつの日\nいつの時でしょう？",
+   "post_time": "2026-11-01T01:19:10.757332+09:00",
+   "upload_time": "2026-11-01T00:45:10+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 3766,
+   "like": 144,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15224,
+   "authors": [
+    {
+     "id": 3450,
+     "name": "蜂蜜"
+    }
+   ],
+   "url": [
+    "https://youtu.be/rCVzRIrk7-I"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "既に過ぎた事でした。耳コﾋﾟ",
+   "lyrics": "",
+   "post_time": "2026-11-04T17:31:26.595154+09:00",
+   "upload_time": "2026-11-01T11:21:30+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 50,
+   "like": 3,
+   "category": "arrange",
+   "imitates": [
+    1886
+   ]
+  },
+  {
+   "id": 15162,
+   "authors": [
+    {
+     "id": 2681,
+     "name": "見捨てて下さい。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/9E3QZxn5oEI"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "䴇",
+   "lyrics": "秋晴れ心地の恣意を見て、\n何がわかるのでしょうか？\n\n\n未だ繰り返す相貌は、\n粗悪な瑕疵を言い付けている。\n“始まり（あなた）”に意味を立て続けた。\n誰も気付かないのに？\n\n踠いた前列を落とし、\n掛けた呵責は避けた。\n後ろめたさに指を指して、\n惑い、\n狂い、\n熱が迸る。\n\n迷子な事物は淡々と、\n無名の知は酷く飄々と。\n秋晴れ心地の恣意を見て、\n何がわかるのでしょうか？",
+   "post_time": "2026-11-01T18:17:53.960234+09:00",
+   "upload_time": "2026-11-01T13:37:37+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 95,
+   "like": 8,
+   "category": "song",
+   "imitates": [
+    87
+   ]
+  },
+  {
+   "id": 15169,
+   "authors": [
+    {
+     "id": 2735,
+     "name": "明日は晴れです。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/jMtZYdixI-U"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "明後日は晴れです。",
+   "lyrics": "据えの中狼狽えるのは、\n私だと謂う、\n昨日見えた星月夜も、\n\n脅かされ、\n隠され、\n信号も、\n閉ざされて、\n赤い光が差し込んで、\n楽になるでしょう。\n\n震えてる、\n幽霊は、\n荒地へと彷徨い込んで、\nいつまでも、\nいつまでも、\n続く道のり。\n\n雨が降り、\nそして止んで、\n地面は乾くのでした。\n満天の青空は、\n一度も来ない。\n\n後ろから声がしたけど、/貴方の声がしたけど、\n振り返ってはいけません。/無視して目を閉じた。\n貴方は誰なのか、/私は誰なのか、\n教えてください。/教えてください。\n\n\n誰も押してくれない押しボタン、\nずっと赤いままの信号機、\n街灯はずっと昏いまま。\n歩道橋の上に何が見える？\n\n明後日の天気は晴れです、\n雨は降りません。\n明後日の天気は晴れです、\n雨は降りません。\n\n怯えてる、\nわたしは、\n荒地へと彷徨い込んで、\nいつまでも、\nいつまでも、\n続く道のり。\n\n雨が降り、\nそして止んで、\n地面は乾くのでした。\n満天の青空は、\n明日来ます。\n\n後ろから声がしたけど、/貴方の声がしたけど、\n振り返ってはいけません。/無視して目を閉じた。\n貴方は誰なのか、/私は誰なのか、\n教えてください。/教えてください。\n\n後ろから声がしたけど、/貴方の声がしたけど、\n振り返ってはいけません。/無視して目を閉じた。\n貴方は誰なのか、/私は誰なのか、\n教えてください。/教えてください。",
+   "post_time": "2026-11-01T19:42:06.715111+09:00",
+   "upload_time": "2026-11-01T18:11:54+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 228,
+   "like": 10,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15210,
+   "authors": [
+    {
+     "id": 2742,
+     "name": "全部滅茶苦茶やんけ終わった😭。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/U0HxYMqSz6U"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "😘",
+   "lyrics": "",
+   "post_time": "2026-11-04T17:31:26.566240+09:00",
+   "upload_time": "2026-11-01T19:50:10+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 132,
+   "like": 4,
+   "category": "song",
+   "imitates": [
+    2,
+    355
+   ]
+  },
+  {
+   "id": 15170,
+   "authors": [
+    {
+     "id": 2731,
+     "name": "午前零時ヲ御知ラセ致シマス。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/yWHUlwLnUi4"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "午前參時を御知らせ致します。",
+   "lyrics": "私は何を求めている、\n貴方に何を求めている？\n隠そう、星のその向かいへと、\nわからないことだらけだね。\n何千回だって繰り返して、\n「散々だ」って放り投げた。\n煩いなんて、言わないでよ、\n嫌いだなんて、言わないでよ！\n夜星に映る愚行権、\n悄気た顔を嗤って。\n揺れた青い星は、\n何を問い何を言う？ \n\n彼らは何を隠しているの？\n彼らは何を視ているの？\n何千回だって繰り返した、\n「限界だ」って叫んでいた。\n沈んだ心、シケた眼差し、\n星を穿って融けるまでを。\n彦星に凪ぐ愚行権、\n時化た雨に打たれて、\n宵と染まる街に、\n何を請い何をする？\n岸による波にさらわれて消える暮明は、\n有り得ないのに夢を視てる、\n何を求めてるのか？\n\n\n夜星に映る愚行権、\n悄気た顔を嗤って。\n揺れた青い星は、\n何を問い何を言う？\n冷えたその指で、\n濡れた顔を拭って。\n故に融けるベルは、\n参時を知らせている。\n道を開けろ。",
+   "post_time": "2026-11-01T20:11:33.919619+09:00",
+   "upload_time": "2026-11-01T20:00:07+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 3770,
+   "like": 159,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15196,
+   "authors": [
+    {
+     "id": 610,
+     "name": "全て您の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/DYhxe19-1V0"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "In shadow-Remix",
+   "lyrics": "",
+   "post_time": "2026-11-02T07:31:13.636780+09:00",
+   "upload_time": "2026-11-01T20:30:09+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 1434,
+   "like": 0,
+   "category": "arrange",
+   "imitates": []
+  },
+  {
+   "id": 15187,
+   "authors": [
+    {
+     "id": 3749,
+     "name": "すべまん"
+    }
+   ],
+   "url": [
+    "https://youtu.be/GyiVDeRgmic",
+    "https://nicovideo.jp/watch/sm46994275"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "IMITATE KING",
+   "lyrics": "ネジマキみあ\nネジマキみあ\n\n国道を沿う常世の天狗\n模倣の頂点に降り立つメシア\nVoice Male Ohの発見者\n彼こそが我らのコロンブス\n争い絶えぬ汚れきった世界\n火種にもなり得る女神\n無断転載許さない通報\nいいよ！こいよ！今も増える模倣\nさあ今このidea_0から聴こう \n空は黒く染まり天高くへと \n聖なる二次創作を受け入れ \n雲散霧消の時　彼はかく語りき\n\nお前やりますねぇスギ\nネジマキみあ！ネジマキみあ！\nお前やりますねぇスギ\nネジマキみあ！ネジマキみあ！\nお前やりますねぇスギ\nネジマキ深藍 一生界隈の宝物\n一生界隈の宝物\n\nネットでバカにする愚者たちよ \n悔い改めて彼に許しを請え \n深藍メロディなどではない \n彼こそが始祖に近づきし男 \nN-E-J-I-M-A-K-I ネジマキみあ！ \n全てみんなの所為です。 \n\nさあ今このidea_0から聴こう \n空は黒く染まり天高くへと \n聖なる二次創作を受け入れ\n雲散霧消の時　彼はかく語りき\n\nお前やりますねぇスギ\nネジマキみあ！ネジマキみあ！\nお前やりますねぇスギ\nネジマキみあ！ネジマキみあ！\nお前やりますねぇスギ\nネジマキ深藍 一生界隈の宝物\n一生界隈の宝物\n\n全てに罪をなすりつけた男\nみんなの所為にする男\nアカウントも曲も多すぎる男 \n信号の数だけ強くなる男 \n記憶を蔑ろにされた男 \n作る曲全てが保存される女 \n\n作曲しただけで世界を作った \n彼にはこの称号が相応しい \"模倣の王\"\nIMITATE KING! IMITATE KING! \n\nさあ今この別離を受け入れよう \n空は黒く染まり天高くへと \n聖なるn次創作を享受し \n雲散霧消の時　彼に祈りの言葉を\n\nお前やりますねぇスギ\nネジマキみあ！ネジマキみあ！\nお前やりますねぇスギ\nネジマキみあ！ネジマキみあ！\nお前やりますねぇスギ\nネジマキ深藍 一生界隈の宝物\n一生界隈の宝物\n\nお前やりますねぇスギ\nネジマキみあ！",
+   "post_time": "2026-11-06T17:35:16.158996+09:00",
+   "upload_time": "2026-11-01T22:19:42+09:00",
+   "is_original": false,
+   "is_joke": true,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 6467,
+   "like": 438,
+   "category": "song",
+   "imitates": [
+    367,
+    421,
+    565,
+    638,
+    656,
+    669,
+    791,
+    976,
+    3414
+   ]
+  },
+  {
+   "id": 15198,
+   "authors": [
+    {
+     "id": 455,
+     "name": "全てが未完成です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/T2pFbw9_ebw"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "ゆき[short]",
+   "lyrics": "屹度　有翅の淡い夢は、\nどちらにせよ奇怪で。\n亥は嗷と鳴く、\n愁眉を寄せて、\n窮境の抵抗機器。\n霎濛拵えて点と成る、\n傲慢な賛美。\n鑰を持つのが、\nあなたならば、\nそれが心地好くって、\n何時も、\n無力な紙の中に巣食っても、\n退廃的計測器。\nガチャンと切れる音、\n全てが未完成です。\n意義を知らず。",
+   "post_time": "2026-11-02T07:59:22.365283+09:00",
+   "upload_time": "2026-11-01T23:00:13+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 113,
+   "like": 11,
+   "category": "song",
+   "imitates": [
+    666
+   ]
+  },
+  {
+   "id": 15140,
+   "authors": [
+    {
+     "id": 2513,
+     "name": "仝て貴方の所為です。"
+    }
+   ],
+   "url": [
+    "https://x.com/all_your_faults/status/2114295916819857741",
+    "https://youtu.be/jJPbjevnBVY"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "​",
+   "lyrics": "有漏な位相を変化させ、\n廃址を尋ねてみました。\n碍子を支えた無標に、\n有余涅槃を覚えました。\n\n脆い三界の先は、\n屯した宿曜が有り、\n形骸化した銀漢を、\n嘘だと言うのでした。\n\n星霜が煌めく街で、\n残暉を眺めていた。\nはずが、\n色褪せて、\n窈冥へ醜化した。\n\n荒涼たなびく終夜で、\n誤りを正した。\n剥落した自我は、\n遺痕とされるのでしょう。\n\n複合化された無為に、\n不可知な意味を見た。\n頽落の濫觴は、\n仝て貴方の所為です。",
+   "post_time": "2026-11-02T14:07:04.944207+09:00",
+   "upload_time": "2026-11-02T00:00:06+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 3780,
+   "like": 111,
+   "category": "song",
+   "imitates": [
+    1316,
+    2305
+   ]
+  },
+  {
+   "id": 15199,
+   "authors": [
+    {
+     "id": 421,
+     "name": "全て誰かの所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/OG8yed1H2Os"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "ㅤ",
+   "lyrics": "真っ暗な還り道にて、\n赤い光が輝く。\n聞こえてますか？\n不思議な音色。\n抜け出すことは出来ず。\n去る者を追う彼らの中、\n私もその一部で。\n好奇心では、\n猫をも殺す、\n頭を抱える孤独。\n花弁は何時か散りますが、\n夢語りの謂れで、\n人を消すのはあなたの唄で、\nそれでよかったのです。\n崩れてゆく。\n\n中立的な意思に身を託し、\n対立的な自販機。\nガチャリと閉じてゆく、\n全て誰かの所為です。\n意識は無く。\n\n\n\n隠された歌声では、\n意図は聞き取れないけど。\n照らされる夢、\n開く言の葉、\nやけに響く鳴き声。\n空いた穴を塞ぐ覚悟は、\nすぐには持てないけど。\n惹きつけられて、\n惑わされてた、\nこれはあなたの所為でしょう？\n濁世へ落ちる雨の粒は、\n明星に咲くのでしょう。\n誰も居ない町の中から、\n悲しみを忘れていた、\n手遅れです。\n\n傍観の果てに論い合う、\n対立的な窓口。\nガチャリと閉じる喉、\n全て誰かの所為です。\n意識は無く。\n\n\n\n通りゃんせ通りゃんせ\nここはどこの細道じゃ\n天神様の細道じゃ\nちっと通してくだしゃんせ\n通りゃんせ通りゃんせ\nここはどこの細道じゃ\n想像の木の実を食べ、\n世界は二つに割れていた。\n通りゃんせ通りゃんせ\nここはどこの細道じゃ\nこの子の七つのお祝いに\nお札をおさめに参ります\n通りゃんせ通りゃんせ\nここはどこの細道じゃ\n天神様の細道じゃ\nちっと通してくだしゃんせ",
+   "post_time": "2026-11-02T11:06:02.406720+09:00",
+   "upload_time": "2026-11-02T00:00:57+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 488,
+   "like": 32,
+   "category": "song",
+   "imitates": [
+    666
+   ]
+  },
+  {
+   "id": 15207,
+   "authors": [
+    {
+     "id": 1877,
+     "name": "ピリオド置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/S5MEUPU1XRw"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "ピリオド13",
+   "lyrics": "弾け飛んだ供物の中を、\n償う様にまだ手繰る、\n干からびた絹、\n棘の上を、\n裸のままで通り過ぎた。\n\n蠟雪を待ちくたびれて、\n唸る鼓動を捧げ、\n陰陽の境を見つけられないまま、\n監視をした。\n\n穏当を欠いたままで、\n傅く誰かの顔を指す。\n静かな場所、\n暗く沈む、\n連想の先にある言葉を。\n流れに身を任せた、\n涙を冷ややかに笑うの。\n気休めなど\n要らないから、\nたらいの中をただ抉るのです。\n\n図面を叩けば、\n楽になると\nするなら、\n鏤骨齧り、\n憎悪を手放せば、\n全てあなたの所為です。",
+   "post_time": "2026-11-03T08:38:16.419958+09:00",
+   "upload_time": "2026-11-02T05:38:18+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 343,
+   "like": 24,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15225,
+   "authors": [
+    {
+     "id": 2742,
+     "name": "全部滅茶苦茶やんけ終わった😭。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/31FPrUqmE-A"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "😘　off vocal",
+   "lyrics": "",
+   "post_time": "2026-11-04T17:31:26.628603+09:00",
+   "upload_time": "2026-11-02T16:18:26+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 35,
+   "like": 1,
+   "category": "offv",
+   "imitates": []
+  },
+  {
+   "id": 15226,
+   "authors": [
+    {
+     "id": 1786,
+     "name": "全て希望の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/I1RGQQXVsx8"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "全てかまたの所為です。 SBKB Remix +‪α‬",
+   "lyrics": "",
+   "post_time": "2026-11-04T18:06:07.205235+09:00",
+   "upload_time": "2026-11-03T00:00:06+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 663,
+   "like": 25,
+   "category": "arrange",
+   "imitates": [
+    850,
+    1270,
+    1324,
+    1999,
+    2000,
+    8539
+   ]
+  },
+  {
+   "id": 15221,
+   "authors": [
+    {
+     "id": 3760,
+     "name": "This is all because I'm conscious."
+    }
+   ],
+   "url": [
+    "https://youtu.be/p38Y9xrTwqE"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "aqua (1)",
+   "lyrics": "",
+   "post_time": "2026-11-04T15:59:37.377865+09:00",
+   "upload_time": "2026-11-03T11:50:22+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": true,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 18,
+   "like": 0,
+   "category": "song",
+   "imitates": [
+    1
+   ]
+  },
+  {
+   "id": 15211,
+   "authors": [
+    {
+     "id": 3755,
+     "name": "微炭酸。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/eW_NiSw2dvk"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "short",
+   "lyrics": "「また明日、」なんて言うけれど、\n本当に逢えるのかなぁ？\n絡まる心の隅にある、\n溶けずに残ってたモノ、\nいえないな。",
+   "post_time": "2026-11-03T15:55:08.656012+09:00",
+   "upload_time": "2026-11-03T15:35:44+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 67,
+   "like": 4,
+   "category": "song",
+   "imitates": [
+    10014
+   ]
+  },
+  {
+   "id": 15227,
+   "authors": [
+    {
+     "id": 2735,
+     "name": "明日は晴れです。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/Fzi98BCUyIQ"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "「明後日は晴れです。」という曲を作りました（動画リンクは概要欄にあります。）　#ボカロ #作曲 #界隈曲 #すべあな界隈 #自作曲 #明日は晴れです。 #明後日は晴れです。",
+   "lyrics": "",
+   "post_time": "2026-11-04T17:31:26.694136+09:00",
+   "upload_time": "2026-11-03T16:26:33+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 466,
+   "like": 3,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15222,
+   "authors": [
+    {
+     "id": 3761,
+     "name": "全て雷撃の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/Sk2qlT5YBKU"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "雷",
+   "lyrics": "",
+   "post_time": "2026-11-04T17:06:17.899121+09:00",
+   "upload_time": "2026-11-03T18:51:14+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": true,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 51,
+   "like": 2,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15212,
+   "authors": [
+    {
+     "id": 2615,
+     "name": "あなたの所為とされた全て。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/QK58faSmXKw"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "無題",
+   "lyrics": "",
+   "post_time": "2026-11-04T17:31:26.657880+09:00",
+   "upload_time": "2026-11-03T20:04:15+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": true,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 429,
+   "like": 24,
+   "category": "song",
+   "imitates": [
+    2
+   ]
+  },
+  {
+   "id": 15215,
+   "authors": [
+    {
+     "id": 3757,
+     "name": "全てが輝いたようだった。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/xhoBRkKP5Uc"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "̇[short]",
+   "lyrics": "ひしゃげた会話の末、\n号哭を忘れた。\n針先の向こうで、\n巡り、\n迷いました。\n\n三度も失った赤い目は、\n重複した意味にすぎなくて。\nやはり、落つわたしの二題目は、\n夢の中　溺れていくのでしょう。\n\n\n訝しいあのさざれ石、\n簪を引き抜いて。\n思い欠けず感じたら、\n交渉は破棄された。\n\nやはり、落つわたしの二題目は、\n重複した意味にすぎなくて。\n三度も失った赤い目は、\n全てが輝いたようだった。",
+   "post_time": "2026-11-04T07:29:02.356343+09:00",
+   "upload_time": "2026-11-03T23:00:10+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 30,
+   "like": 2,
+   "category": "song",
+   "imitates": [
+    2
+   ]
+  },
+  {
+   "id": 15216,
+   "authors": [
+    {
+     "id": 3757,
+     "name": "全てが輝いたようだった。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/7ppGRmwTFbM"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "̇̇[short]",
+   "lyrics": "濁点から飛び出してる、\n灯籠の様に宙を飛ぶ。\n思い出せないあの日の記憶、\n伝えうる記憶。\n鉄を帯び、\n毒だと知って、\n徒花が枯れました。\n\nそれは絶対零度から、\n逃れられないので、\n惑わされないでください。\n蜃気楼が、\n各所を包む。\n\n錆びた腕すら、\n美しいのに、\nその景色を見たときは、\n全てが輝いたようだった。\n\n濁点から飛び出してる、",
+   "post_time": "2026-11-04T07:34:46.481825+09:00",
+   "upload_time": "2026-11-03T23:15:09+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 27,
+   "like": 2,
+   "category": "song",
+   "imitates": [
+    3
+   ]
+  }
+ ],
+ "nenpyo_rows": [
+  {
+   "sheet_row": 2321,
+   "date": "10/29",
+   "pu": "",
+   "title": "それ以上でもそれ以下でも無い、夜星と散るための花",
+   "author": "午前零時ヲ御知ラセ致シマス。",
+   "badge": "🕐",
+   "category": "曲",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=OntEOwhyKSY",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/10110/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2322,
+   "date": "10/29",
+   "pu": "",
+   "title": "すべあな音源で最終鬼畜妹フランドール・S",
+   "author": "堕天使マヨネーズ*Vtuber",
+   "badge": "",
+   "category": "アレンジ",
+   "motif1": "",
+   "motif2": "→最終鬼畜妹フランドール・S",
+   "url": "https://www.youtube.com/watch?v=AU6oXB4EvPo",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15119/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2323,
+   "date": "10/29",
+   "pu": "",
+   "title": "すべあな音源で最終鬼畜妹フランドール・S  #shorts",
+   "author": "堕天使マヨネーズ*Vtuber",
+   "badge": "",
+   "category": "アレンジ",
+   "motif1": "",
+   "motif2": "→最終鬼畜妹フランドール・S",
+   "url": "https://www.youtube.com/watch?v=EBEdMHUYkyY",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15120/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2324,
+   "date": "10/29",
+   "pu": "",
+   "title": "模索01",
+   "author": "全部滅茶苦茶やんけ終わった😭。",
+   "badge": "",
+   "category": "曲",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=ponp-o0wvGI",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/10114/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2325,
+   "date": "10/29",
+   "pu": "",
+   "title": "⧓",
+   "author": "そこで間違えてました。",
+   "badge": "",
+   "category": "曲",
+   "motif1": ".枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=sdF3ReCfeao",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15121/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2326,
+   "date": "10/29",
+   "pu": "",
+   "title": "🧹(short)",
+   "author": "掃除用具置き場",
+   "badge": "",
+   "category": "曲",
+   "motif1": ".[short]枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=xmGUslRff1E",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15213/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2327,
+   "date": "10/29",
+   "pu": "",
+   "title": "ぼちゅ",
+   "author": "maou_UT",
+   "badge": "",
+   "category": "曲",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://scratch.mit.edu/projects/1369584030",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/10113/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2328,
+   "date": "10/29",
+   "pu": "",
+   "title": "ぼちゅ",
+   "author": "全て魔王の所為です。",
+   "badge": "",
+   "category": "曲",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=mk9oPz7JloM",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15161/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2329,
+   "date": "10/30",
+   "pu": "",
+   "title": "模倣週報 Generated by Muse 試験運用開始",
+   "author": "橘 / 模倣月報",
+   "badge": "❄🔢🐕️+",
+   "category": "企画",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://x.com/tach_bana_/status/2116162516376318428",
+   "url2": "",
+   "lyrics": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2330,
+   "date": "10/31",
+   "pu": "",
+   "title": "プラィア",
+   "author": "全て虞美の所為です。",
+   "badge": "🍁",
+   "category": "曲",
+   "motif1": "アブジェ枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=yevsbBitmek",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15136/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2331,
+   "date": "10/31",
+   "pu": "",
+   "title": "宴宴宴",
+   "author": "全て虞美の所為です。",
+   "badge": "🍁",
+   "category": "曲",
+   "motif1": "...枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=iSreT2M6FUw",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15137/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2332,
+   "date": "10/31",
+   "pu": "",
+   "title": "アレンジしました。",
+   "author": "全て希望の所為です。",
+   "badge": "🌌",
+   "category": "メドレー",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=7GcdO_9AN4o",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15133/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2333,
+   "date": "10/31",
+   "pu": "",
+   "title": "⏎ arrange",
+   "author": "全部滅茶苦茶やんけ終わった😭。",
+   "badge": "",
+   "category": "アレンジ",
+   "motif1": "",
+   "motif2": "→⏎",
+   "url": "https://www.youtube.com/watch?v=_L2Vcx5LgV4",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/10128/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2334,
+   "date": "10/31",
+   "pu": "",
+   "title": "7200bph",
+   "author": "subetekakonoseidesu",
+   "badge": "😍",
+   "category": "曲",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=oDxtNcQFba8",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/10130/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2335,
+   "date": "10/31",
+   "pu": "",
+   "title": "7200bph[instrumental]",
+   "author": "全て苛虐な所為です。",
+   "badge": "😍",
+   "category": "オフボ",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=P78KM1nQSTI",
+   "url2": "",
+   "lyrics": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2336,
+   "date": "10/31",
+   "pu": "",
+   "title": "鮓",
+   "author": "栗鼠に化けていたのです。",
+   "badge": "",
+   "category": "曲",
+   "motif1": ".[short]枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/shorts/SQcdKDn65FE",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15128/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2337,
+   "date": "10/31",
+   "pu": "",
+   "title": "⮸",
+   "author": "全て怏々の所為です。",
+   "badge": "",
+   "category": "曲",
+   "motif1": "本家以外模倣",
+   "motif2": "堵🔳模倣",
+   "url": "https://www.youtube.com/watch?v=_4-yp2WcBVU",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15123/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2338,
+   "date": "10/31",
+   "pu": "",
+   "title": "⏎　すしたべゲームズRemix",
+   "author": "すしたべゲームズ",
+   "badge": "",
+   "category": "アレンジ",
+   "motif1": "",
+   "motif2": "→⏎",
+   "url": "https://www.youtube.com/watch?v=ZmBatev-sfk",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15141/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2339,
+   "date": "10/31",
+   "pu": "",
+   "title": "Tape1.mp4",
+   "author": "user name 1119(アンテau攻略者兼制作者)",
+   "badge": "",
+   "category": "DSC",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=fb8njw3bBjI",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15129/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2340,
+   "date": "10/31",
+   "pu": "",
+   "title": "█",
+   "author": "全てあなたの行為です。",
+   "badge": "🥗",
+   "category": "曲",
+   "motif1": ".枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=3hGsifpSNaA",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15144/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2341,
+   "date": "10/31",
+   "pu": "",
+   "title": "■■についての報告",
+   "author": "この先は行き止まりです。",
+   "badge": "",
+   "category": "予告",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=kFghPIAh7vo",
+   "url2": "",
+   "lyrics": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2342,
+   "date": "10/31",
+   "pu": "",
+   "title": "にっぽん昔ばなし（アニメソング）[arrange]",
+   "author": "全て苛虐な所為です。",
+   "badge": "😍",
+   "category": "アレンジ",
+   "motif1": "",
+   "motif2": "→にっぽん昔ばなし",
+   "url": "https://www.youtube.com/watch?v=Xra-AJCBrCw",
+   "url2": "",
+   "lyrics": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2343,
+   "date": "10/31",
+   "pu": "",
+   "title": "非仮定",
+   "author": "全て生きていた私の所為です。",
+   "badge": "",
+   "category": "曲",
+   "motif1": "本家以外模倣",
+   "motif2": "幻風景🔢模倣",
+   "url": "https://www.youtube.com/watch?v=26G4gI3NVX0",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15167/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2344,
+   "date": "11/1",
+   "pu": "",
+   "title": "奔星",
+   "author": "全て行方の所為です。",
+   "badge": "🥬",
+   "category": "曲",
+   "motif1": "表裏枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=Tmd7G6iDJ20",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15145/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2345,
+   "date": "11/1",
+   "pu": "",
+   "title": "暮鐘[short]",
+   "author": "全てあの子のために。",
+   "badge": "",
+   "category": "曲",
+   "motif1": "教育枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=4X69fS0yR-Q",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/10129/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2346,
+   "date": "11/1",
+   "pu": "",
+   "title": "ゆき[short]",
+   "author": "全てが未完成です。",
+   "badge": "",
+   "category": "曲",
+   "motif1": "本家以外模倣",
+   "motif2": "かごめ🔩模倣",
+   "url": "https://www.youtube.com/watch?v=T2pFbw9_ebw",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15198/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2347,
+   "date": "11/1",
+   "pu": "",
+   "title": "IMITATE KING",
+   "author": "すべまん",
+   "badge": "",
+   "category": "アレンジ",
+   "motif1": "",
+   "motif2": "→INMU KING",
+   "url": "https://www.youtube.com/watch?v=GyiVDeRgmic",
+   "url2": "https://www.nicovideo.jp/watch/sm46994275",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15187/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2348,
+   "date": "11/1",
+   "pu": "",
+   "title": "In shadow-Remix",
+   "author": "全て您の所為です。",
+   "badge": "🪪",
+   "category": "アレンジ",
+   "motif1": "",
+   "motif2": "→⠀❔",
+   "url": "https://www.youtube.com/watch?v=DYhxe19-1V0",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15196/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2349,
+   "date": "11/1",
+   "pu": "",
+   "title": "寒空",
+   "author": "仝て貴方の所為です。",
+   "badge": "🟰",
+   "category": "曲",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=vB98618Ims8",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15139/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2350,
+   "date": "11/1",
+   "pu": "",
+   "title": "😘",
+   "author": "全部滅茶苦茶やんけ終わった😭。",
+   "badge": "",
+   "category": "曲",
+   "motif1": ".[short]枠",
+   "motif2": "ゆ?⚰️模倣",
+   "url": "https://www.youtube.com/watch?v=U0HxYMqSz6U",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15210/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2351,
+   "date": "11/1",
+   "pu": "",
+   "title": "既に過ぎた事でした。耳コﾋﾟ",
+   "author": "蜂蜜",
+   "badge": "",
+   "category": "アレンジ",
+   "motif1": "",
+   "motif2": "→🌆",
+   "url": "https://www.youtube.com/watch?v=rCVzRIrk7-I",
+   "url2": "",
+   "lyrics": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2352,
+   "date": "11/1",
+   "pu": "",
+   "title": "明後日は晴れです。",
+   "author": "明日は晴れです。",
+   "badge": "",
+   "category": "曲",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=jMtZYdixI-U",
+   "url2": "",
+   "lyrics": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2353,
+   "date": "11/1",
+   "pu": "",
+   "title": "午前參時を御知らせ致します。",
+   "author": "午前零時ヲ御知ラセ致シマス。",
+   "badge": "🕐",
+   "category": "曲",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=yWHUlwLnUi4",
+   "url2": "",
+   "lyrics": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2354,
+   "date": "11/2",
+   "pu": "",
+   "title": "ㅤ",
+   "author": "全て誰かの所為です。",
+   "badge": "",
+   "category": "曲",
+   "motif1": "本家以外模倣",
+   "motif2": "かごめ🔩模倣",
+   "url": "https://www.youtube.com/watch?v=OG8yed1H2Os",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15199/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2355,
+   "date": "11/2",
+   "pu": "",
+   "title": "ピリオド13",
+   "author": "ピリオド置き場",
+   "badge": "🌠",
+   "category": "不明",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=S5MEUPU1XRw",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15207/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2356,
+   "date": "11/2",
+   "pu": "",
+   "title": "😘　off vocal",
+   "author": "全部滅茶苦茶やんけ終わった😭。",
+   "badge": "",
+   "category": "オフボ",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=31FPrUqmE-A",
+   "url2": "",
+   "lyrics": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2357,
+   "date": "11/3",
+   "pu": "",
+   "title": "short",
+   "author": "微炭酸。",
+   "badge": "",
+   "category": "曲",
+   "motif1": "本家以外模倣",
+   "motif2": "雪が溶けてしまうまで。💣️模倣",
+   "url": "https://www.youtube.com/watch?v=eW_NiSw2dvk",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15211/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2358,
+   "date": "11/3",
+   "pu": "",
+   "title": "̇[short]",
+   "author": "全てが輝いたようだった。",
+   "badge": "",
+   "category": "曲",
+   "motif1": ".[short]枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=xhoBRkKP5Uc",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15215/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2359,
+   "date": "11/3",
+   "pu": "",
+   "title": "̇̇[short]",
+   "author": "全てが輝いたようだった。",
+   "badge": "",
+   "category": "曲",
+   "motif1": "..[short]枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=7ppGRmwTFbM",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15216/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2360,
+   "date": "11/3",
+   "pu": "",
+   "title": "無題",
+   "author": "あなたの所為とされた全て。",
+   "badge": "",
+   "category": "曲",
+   "motif1": ".[short]枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=QK58faSmXKw",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15212/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2361,
+   "date": "11/3",
+   "pu": "",
+   "title": "aqua (1)",
+   "author": "This is all because I'm conscious.",
+   "badge": "",
+   "category": "DSC",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=p38Y9xrTwqE",
+   "url2": "",
+   "lyrics": "https://lyrics.imicomweb.com/songs/15221/",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2362,
+   "date": "11/3",
+   "pu": "",
+   "title": "全てかまたの所為です。 SBKB Remix +‪α‬",
+   "author": "全て希望の所為です。",
+   "badge": "",
+   "category": "アレンジ",
+   "motif1": "",
+   "motif2": "→全てかまたの所為です。",
+   "url": "https://www.youtube.com/watch?v=I1RGQQXVsx8",
+   "url2": "",
+   "lyrics": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2363,
+   "date": "11/3",
+   "pu": "",
+   "title": "「明後日は晴れです。」という曲を作りました（動画リンクは概要欄にあります。）　#ボカロ #作曲 #界隈曲 #すべあな界隈 #自作曲 #明日は晴れです。 #明後日は晴れです。",
+   "author": "明日は晴れです。",
+   "badge": "",
+   "category": "曲",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=Fzi98BCUyIQ",
+   "url2": "",
+   "lyrics": "",
+   "haishin": "",
+   "haishin2": ""
+  }
+ ],
+ "nenpyo_title_colors": {
+  "retrieved_at": {
+   "user_local": "2026-11-06T17:58:15.783+09:00",
+   "user_timezone": "Etc/GMT-9",
+   "utc": "2026-11-06T08:58:15.783Z"
+  },
+  "sheets": [
+   {
+    "data": [
+     {
+      "rowData": [
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "green": 0.6,
+             "red": 1
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "green": 0.6,
+             "red": 1
+            }
+           }
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "update_history": [
+  {
+   "sheet_row": 2715,
+   "date": "2026/10/28",
+   "who": "あさぎ色25号",
+   "change": "χ仏にダイヤ枠、旧😏,😏,雨が、教えてくれた。,⏎,​,すべては飲酒運転の爺のせいす,Ⅲ話,⩆を追加、すべかし10102まで"
+  },
+  {
+   "sheet_row": 2716,
+   "date": "2026/10/29",
+   "who": "あさぎ色25号",
+   "change": "鵤に金枠"
+  },
+  {
+   "sheet_row": 2717,
+   "date": "2026/10/29",
+   "who": "動点。",
+   "change": "𘈩𘈚に金枠"
+  },
+  {
+   "sheet_row": 2718,
+   "date": "2026/10/30",
+   "who": "でこぴん",
+   "change": "[short]、聞こえますか？あの日聴いたあの歌はとうに意味を失いましたか？何かできることはありましたか？どうせ結局、全てが無に帰すのでしょう。を追加、巡　耳コピのURLを修正"
+  },
+  {
+   "sheet_row": 2719,
+   "date": "2026/10/31",
+   "who": "でこぴん",
+   "change": "⮸、褀:褀褁　／‣、⏎ arrange、7200bph、暮鐘[short]、₂、卜、ヹヷラ゙冫ヮ゙卜、鮓を追加"
+  },
+  {
+   "sheet_row": 2720,
+   "date": "2026/11/1",
+   "who": "橘",
+   "change": "すべかしさんより提供いただいたデータを元にすべかし列の自動追加分を反映　すべあな界隈模倣者図鑑 サービス開始、模倣週報を追加"
+  },
+  {
+   "sheet_row": 2721,
+   "date": "2026/11/1",
+   "who": "でこぴん",
+   "change": "プラィア、宴宴宴、アレンジしました。、⮸を編集　⏎　すしたべゲームズRemix、█、ぼちゅを追加"
+  },
+  {
+   "sheet_row": 2722,
+   "date": "2026/11/2",
+   "who": "あさぎ色25号",
+   "change": "Ư̡̢̫͛̀͝n̢̮ͬ̑̾͞ͅt̖̤̟͛͆̈́į̷̡̡̨̬̾ͦ̇͢ṯ̶͈̦͇ͭ́̃͋̿l̵̡̛̯̞̳̈͢ȩ̜̦̌̌̚d̝̤̭̫̀ͯ̕、ぼちゅ、Tape1.mp4、​（仝て貴方の所為です。）、ゆき[short]、IMITATE KINGを追加、すべかし10131まで、15122~15198（10132~15121は、「すべかし列の自動追加分」と思われる）"
+  },
+  {
+   "sheet_row": 2723,
+   "date": "2026/11/3",
+   "who": "でこぴん",
+   "change": "😘を追加"
+  }
+ ]
+}
