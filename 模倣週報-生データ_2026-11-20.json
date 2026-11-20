@@ -1,0 +1,6934 @@
+{
+ "title": "模倣週報 生データ",
+ "week": {
+  "start": "2026-11-11",
+  "end": "2026-11-17"
+ },
+ "generated_at": "2026-11-20T18:03:40+09:00",
+ "compiled_note": "すべ歌詞APIは対象週ちょうど（2026-11-11〜2026-11-17）で2パス取得し統合（両パス69曲で一致）。再生数・高評価数はすべ歌詞APIの値をそのまま記録。直接取得した3曲の再生数はYouTube側の値。タイトル・名義の表示は号の文面では年表表記を正とした。タイトル文字色はC列で判定（紫=リメイク4曲・橙=再投稿1曲を新曲数Nとバッジ動向から除外。11/14の4行にある濃い灰色は定義色でないため黒扱い）。年表11/17の行『fonte ignota_00』はURLがなく直接取得できなかったため再生数不明。",
+ "songs": [
+  {
+   "id": 15266,
+   "authors": [
+    {
+     "id": 2545,
+     "name": "全て貴方の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/O45NtWemBxU"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "K²　耳コピ(旧:⧉1111)",
+   "lyrics": "",
+   "post_time": "2026-11-11T09:31:29.923950+09:00",
+   "upload_time": "2026-11-11T00:00:07+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": true,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 7117,
+   "like": 0,
+   "category": "arrange",
+   "imitates": [
+    18
+   ]
+  },
+  {
+   "id": 15338,
+   "authors": [
+    {
+     "id": 2157,
+     "name": "伊瀬真梨"
+    }
+   ],
+   "url": [
+    "https://youtu.be/5m1C-hX9ypc"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "5m1C-hX9ypc",
+   "lyrics": "冷え込んだ露の中、\n今はされど平行線。\nいつかまた　と言っても、\n明日は来ないけど。\n\n手と手、絡めて、\n寒さを覆い隠したら。\n悴んだ眼で、\nいつもあなたを見ています。",
+   "post_time": "2026-11-13T13:43:28.024078+09:00",
+   "upload_time": "2026-11-11T11:11:34+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 978,
+   "like": 9,
+   "category": "song",
+   "imitates": [
+    2
+   ]
+  },
+  {
+   "id": 15345,
+   "authors": [
+    {
+     "id": 2681,
+     "name": "見捨てて下さい。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/ao_3CbmB9rA"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "䴇 piano solo",
+   "lyrics": "",
+   "post_time": "2026-11-13T19:35:00.985710+09:00",
+   "upload_time": "2026-11-11T14:56:19+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 605,
+   "like": 9,
+   "category": "arrange",
+   "imitates": [
+    15162
+   ]
+  },
+  {
+   "id": 15320,
+   "authors": [
+    {
+     "id": 1695,
+     "name": "全て記録の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/vfcMXjtjlhc"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "⧰⧰⧰[short]",
+   "lyrics": "縛られた両の脚で、\n自由を得ることは出来ず、\n惨い醜悪さえ、\n唯、\n愛おしく視えるのです。\n縛られた両の脚が、\n下らない幻想を断つ。\n其処にある痕跡は、\n今、\nどうしようもないのです。\n\n頭の中は愚茶愚茶で、\n何も理解出来る筈もないが、\n閉ざされた扉を開け、\n水面に映るその偶像を見た。\n\n異形なその人影が、\nわたしを追いかけている。\nつまらない妄言に溺れ、\n自ら毒を呷るのです。\n見えない物を信じて、\n裏返り謗られて、\n振り返る刻は既に遅し、\n息が止まった。\n全て記録の所為です。",
+   "post_time": "2026-11-12T07:56:11.324373+09:00",
+   "upload_time": "2026-11-11T20:00:06+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 78,
+   "like": 7,
+   "category": "song",
+   "imitates": [
+    11
+   ]
+  },
+  {
+   "id": 15317,
+   "authors": [
+    {
+     "id": 2607,
+     "name": "subetekakonoseidesu"
+    }
+   ],
+   "url": [
+    "https://youtu.be/me8E2KE7iBw"
+   ],
+   "imitateds": [
+    15431
+   ],
+   "prush": null,
+   "title": "Œ˘",
+   "lyrics": "また褞袍が觝れた、鰮など。\n惟子を耕す頃、曩に斈ぶわたし。\n扠る酢橘、擣ける胃朞り。\n柏餅の下すったこと、強ち粢。\n\n畄まる甌は矼くあり、\n黒繻子の色際映えるサブスクリプション。\n御禦ぎも皜く白く高く示す、\n砌握るポートレート急ぐ疉なり。\n\nA-A-,A-A,A-A-AAAAA-,A-A-AAA-A-,\nA-A-A-A-A,A-A-,A,A-A-A-A,A-A-.\n\n窯入れる粫の筅か箚、\nバイナリ化す糴から糶の粕。\n窯入れる粫の筅か箚、\nバイナリ化す糴から糶の粕。\n窯入れる粫の筅か箚、\nバイナリ化す糴から糶の粕。\n\nA-A-,A-A,A-A-AAAAA-,A-A-AAA-A-,\nA-A-A-A-A,A-A-,A,A-A-A-A,A-A-.\n\nまた褞袍が觝れた、鰮など。\n惟子を耕す頃、曩に斈ぶわたし。",
+   "post_time": "2026-11-12T01:59:38.770168+09:00",
+   "upload_time": "2026-11-11T20:26:10+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 1644,
+   "like": 0,
+   "category": "song",
+   "imitates": [
+    18,
+    9211
+   ]
+  },
+  {
+   "id": 15318,
+   "authors": [
+    {
+     "id": 3778,
+     "name": "全てあなたの物です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/Nl4B8Wo6e3U"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "猩",
+   "lyrics": "遠く、遠くの御伽噺。\n迷い込み、飢えを目にしたが。\nいつか、彼方にて導かれた、\n曇った夜空の世迷言。\n\n三つ星も二度と宛てられない、\n引きづる言葉に点を付けた。\n晦い現をあなたに掛けて、\n裏の裏を見ては、\n誰かが▇▇たの？\n約束ですから。\n\n離散した円弧を描いては、\n祝詞を涸らす長十度。\n紅く錆びれた現世に、\n何を結びましたか？\n\n\n掌から堕ちた亡骸は笑い、\n窓を踏む、泥で記し付ける。\nどうか、彼方では何も知らず、\n霽れた青空を眺めていて。\n\n繋がれてしまう彼の声は、\n次の世を祷る意味も忘れ。\n煌る指先に涙が落つ、\n先の後ろを見た。\nあなたの所為なの？\n全てを・・・\n\n廻りゆく明日に望みを絶ち、\n呪った声は増十二度。\n黒く寂れた仮の世は、\n全てあなたの物です。\n\nいつまでも晦いまま。\nきっと、独り善がりで。\n溺れてしまえたなら、\n私を信じてくれたのに。\n\n何も知らずに、何も見えずに、\n後戻りはできないようです。\n温度のない傘の中、\n手を離した。君を離した。\n昔々の夢に見た、\n▇(あかいろ)だった。",
+   "post_time": "2026-11-11T21:05:20.156270+09:00",
+   "upload_time": "2026-11-11T20:30:06+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 564,
+   "like": 39,
+   "category": "song",
+   "imitates": [
+    87,
+    1316,
+    4461
+   ]
+  },
+  {
+   "id": 15373,
+   "authors": [
+    {
+     "id": 3750,
+     "name": "후추置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/rmfoQr4kIF0"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "K²（Chiptune ver.）",
+   "lyrics": "",
+   "post_time": "2026-11-16T07:32:44.980290+09:00",
+   "upload_time": "2026-11-11T20:30:36+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 53,
+   "like": 1,
+   "category": "arrange",
+   "imitates": [
+    18
+   ]
+  },
+  {
+   "id": 15332,
+   "authors": [
+    {
+     "id": 1209,
+     "name": "全て苛虐な所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/sF4guuRfAs8"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "Œ˘[instrumental]",
+   "lyrics": "",
+   "post_time": "2026-11-13T05:31:31.994110+09:00",
+   "upload_time": "2026-11-11T20:49:12+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 222,
+   "like": 0,
+   "category": "offv",
+   "imitates": []
+  },
+  {
+   "id": 15319,
+   "authors": [
+    {
+     "id": 1109,
+     "name": "全て秋霖の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/freP1Folii4"
+   ],
+   "imitateds": [
+    14595
+   ],
+   "prush": null,
+   "title": "茫漠",
+   "lyrics": "落陽が照らした、\n行く当ても無い儘で、\n振り返れば其処に、\n足跡が残っていた。\n\n嗚呼、浅墓な徒花は、\n救いようが無い程、\n弱さを隠せない。\n\n波の音　掻き消されて、\n閉じ込められていた。\n誰にも邪魔されない様に、\n月の影を追い掛けていた。\n何時までも、ずっと。\n淡く、切り取られて行く。\n\n\n何処へ行こうかな、\n戻れ亡くなる前に。\n手を伸ばしてみても、\n何も掴めやしない。\n\n嗚呼、暖かな風の中、\n如何しようも無い程、\n泪が溢れそうで。\n\n彼の雲を見下ろして、\n君を追い掛ける。\n見失って仕舞わない様に。\n潰れた光を集めて、\n息が過ぎて行く。\n出鱈目な毎日でも、",
+   "post_time": "2026-11-13T14:31:27.365258+09:00",
+   "upload_time": "2026-11-11T21:15:06+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 657,
+   "like": 51,
+   "category": "song",
+   "imitates": [
+    7
+   ]
+  },
+  {
+   "id": 15323,
+   "authors": [
+    {
+     "id": 1050,
+     "name": "ケツバット置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/nSt_NOBqsaA"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "⚾️⚾️",
+   "lyrics": "",
+   "post_time": "2026-11-12T09:31:09.765429+09:00",
+   "upload_time": "2026-11-11T21:30:10+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 264,
+   "like": 13,
+   "category": "arrange",
+   "imitates": []
+  },
+  {
+   "id": 15321,
+   "authors": [
+    {
+     "id": 2641,
+     "name": "あなたには失望しました。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/ii-Bcm6KyTk"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "# N / A（別タイトル: A\\И# ）",
+   "lyrics": "4R水槽に溶ける．\n思考回路を焼く．\n蒼蓋をignore\n波浪は堰き止められ．\n歪みは増して．\n雲隠れした空さえ青く．\n低く𦎅う．\n\n狡獪を正す．\n公的ヴェールは爛れ．\n韜晦を知れば．\nχは暴かれ．\n傾いて．\n合図を待たず斃ねば．\nハルナリアの患者は丸く乿まる．\n\n薄明が照らした．\n虚飾を望む．\n竜の住む雲を見下ろして．\nひとりでに色褪せた．\n\n頽廃で損ねる返り血、\n廃材で出来た堕天使．\nHi-Fiで褪せたアネイジー．\nその色は．\nその音は．\n忘れ去られていたとしても．\n何時か？えるでしょう？\n真綿に包んだ針に縋って！\n\n心地良い音で虚脱に堕ちた。\n\n\n薄明が照らした．\n虚飾を拒む．\n宙吊りの模型を見つめて．\n消え失せていく．\n証左も．\n鬨も．\n井の中．\n\n位相の矜持を孕み手を伸ばし．\n暮色に染まる詩を銜める．\n蛇蝎視したカラダを殺して．\n闇に溶けていった外套を．\n奪い去って遁げようと．\n流れに呑まれて行って．\n追いかけるように宙を羽搏いた．\n時化た双眸を濡らして．\n嘲って仕舞えば…\n\n魂の奥底を見つめている．\n此処に安寧は無い．\n鼓動が身を揺らした．\n掠れた声で呼び止めた．\n希望を模って揺らぐ．\n毫煦の中．\nきっと夢を見る．",
+   "post_time": "2026-11-18T20:09:16.084434+09:00",
+   "upload_time": "2026-11-11T21:58:06+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": true,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 4061,
+   "like": 203,
+   "category": "song",
+   "imitates": [
+    18,
+    9732
+   ]
+  },
+  {
+   "id": 15293,
+   "authors": [
+    {
+     "id": 1050,
+     "name": "ケツバット置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/JeLwtrpwloc"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "「ケツ」と言う度に加速する「欠[short]」",
+   "lyrics": "",
+   "post_time": "2026-11-10T03:32:13.111474+09:00",
+   "upload_time": "2026-11-11T22:30:09+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 53,
+   "like": 1,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15277,
+   "authors": [
+    {
+     "id": 2545,
+     "name": "全て貴方の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/OXdWxcv4cL4"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "K²　CXXXIIアレンジ（旧:⟳XXXII）",
+   "lyrics": "硝子の向こうで、羽ばたいていた。\n目癈の虫が火の中に、\n自ら飛び込むのを見た。\n\n快楽の前に、跪くなら。\n罪悪感と嫌悪が、踊るでしょう。\n\n照らされて、燃えてゆく、\n金色の翅の、\nバケモノが、飛んでいった。\nバケモノは、泣いていた。\n\n形など無いはずの、憾みがどろりと。\nこちらを向き、見つめていた。\n幽き声の詩が、幾重にも重なり。\n一つの意味になるのでしょう。\n\n\n徒花の声に、耳を貸す度。\n己の無知や愚かさは、\n自ら滑り堕ちて行く。\n\n暗澹の果に、辿り着く頃。\n憎悪も安堵も無邪気に、笑うでしょう。\n\n手も足も、目も口も、\n無いままゆらゆらと。\n影だけが、浮いていた。\n影だけが、揺れていた。\n\n行方知れずは嫌だ、手を伸ばしたよ。\n指先を掴んでくれた。\n泡沫の声がした、たとえ聴こえなくとも。\n偽物の美しささえも、\n愛おしくて。\n\n嗚呼、破綻してしまったようです。\n安心をしてください、\n居なくならないでしょう。\n白鳥は未だ歌わず。\n\n形など無いはずの、憾みがどろりと。\nこちらを向き、見つめていた。\n幽き声の詩が、幾重にも重なり。\n一つの意味になるのでしょう。\n\n形など無いはずの、憾みがどろりと。\nこちらを向き、見つめていた。\n幽き声の詩が、幾重にも重なり。\n一つの意味になるのでしょう。\n\n形など無いはずの、憾みや妬みさえ。\n名前がついてしまうのでしょう。\n幽き翅が空に、ばらばらと解けた。\nバケモノは、溶けていった。\n影だけが、揺れていた。",
+   "post_time": "2026-11-14T16:08:58.355768+09:00",
+   "upload_time": "2026-11-11T23:00:06+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 8899,
+   "like": 545,
+   "category": "arrange",
+   "imitates": [
+    16,
+    18,
+    7865
+   ]
+  },
+  {
+   "id": 15294,
+   "authors": [
+    {
+     "id": 3734,
+     "name": "この先は行き止まりです。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/y8s7v_AURdg"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "夜の雨音に耳を澄ませば",
+   "lyrics": "帰り道の夜空、\n雨雲に見た流星、\n傘を差して走る、\n跳ねていた足音。\n\n身に染みたのは、\n冷たい空気と、風の影。\n膜に滴る線と跡、\n無碍に消えた果ての隔たり。\n\n見上げた空は海の様、\n延々と泣いた雲の色。\n夜の雨音に耳を澄ませば、\n響く喧噪も音の泡。\n\n\n交じる海の欠片、\n波紋が走る跡、\n髪の先を撫でる、\n冷えた風の針。\n\nあしたのそらに\nめざしたかたちは\nわれたまま\nつかれたさきは\nめにみえず\nただのうそで\nくるしくなって\n\n見上げた空は海の様、\n永遠と泣いた雲の糸。\n夜の雨音に耳を澄ませば、\n喧噪の泡も弾けていく。\n\n\n信号機の、\n赤い光は反射して、\n目眩く足が翔んで、\n紅い水が混ざる。\n\n見上げた空は海の様、\n永遠と泣いた雲の糸。\n夜の雨音に耳を澄ませば、\n喧噪の泡も弾けていく。\n\n見上げた空は海の様、\n永遠と泣いた人の色。\n夜の雨音に耳を澄ませば、\n響く喧噪も泡になる。\n\n\n還り道の夜空、\n飛び去る雨の音。",
+   "post_time": "2026-11-12T10:37:58.402366+09:00",
+   "upload_time": "2026-11-11T23:10:09+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 67,
+   "like": 3,
+   "category": "song",
+   "imitates": [
+    14
+   ]
+  },
+  {
+   "id": 15333,
+   "authors": [
+    {
+     "id": 1050,
+     "name": "ケツバット置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/4YQdQKPd1xI"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "【モテたい男子必見】すべあな風編曲のやり方【雑説明】",
+   "lyrics": "",
+   "post_time": "2026-11-13T13:25:23.853644+09:00",
+   "upload_time": "2026-11-11T23:15:07+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": true,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 269,
+   "like": 11,
+   "category": "song",
+   "imitates": [
+    1306
+   ]
+  },
+  {
+   "id": 15324,
+   "authors": [
+    {
+     "id": 1050,
+     "name": "ケツバット置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/il02gCkzb74"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "yurameki3",
+   "lyrics": "穴の開く両の眼は、\n痛むはずもないらしくて。\n柔らかい捏造が、\n視神経を焼き切る。\n穴の開く両の眼は、\n朽ち果てたリズムが違い、\n柔らかい燕石に、\n黒い液が垂れてく。\n\n訪問者が嘆く部屋に、\n置いて行かれる私たち。\n不明瞭な音が\n啄むのです。\n\n不快な音を鳴らして、\n無い爪を立てるから。\n形骸化した心は、\nもう二度と戻らない。\n恰もあなたを思い、\n行動するように見る。\n遅効性の毒針を、\nもう忘れたい。\n全てゆらめきの所為です。",
+   "post_time": "2026-11-13T12:54:52.454933+09:00",
+   "upload_time": "2026-11-11T23:30:10+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 94,
+   "like": 2,
+   "category": "song",
+   "imitates": [
+    11
+   ]
+  },
+  {
+   "id": 15325,
+   "authors": [
+    {
+     "id": 1050,
+     "name": "ケツバット置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/5Q7V55U0Brg"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "名称未設定.bat",
+   "lyrics": "",
+   "post_time": "2026-11-12T19:33:38.341435+09:00",
+   "upload_time": "2026-11-11T23:35:09+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 173,
+   "like": 10,
+   "category": "arrange",
+   "imitates": [
+    4209
+   ]
+  },
+  {
+   "id": 15334,
+   "authors": [
+    {
+     "id": 1050,
+     "name": "ケツバット置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/9mEEQhbcCKI"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "#sbt34_",
+   "lyrics": "",
+   "post_time": "2026-11-13T13:26:08.903621+09:00",
+   "upload_time": "2026-11-11T23:40:09+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": true,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 54,
+   "like": 2,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15335,
+   "authors": [
+    {
+     "id": 1050,
+     "name": "ケツバット置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/Wjzgh7gkzYA"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "#kyouheihippai",
+   "lyrics": "",
+   "post_time": "2026-11-13T05:31:32.064262+09:00",
+   "upload_time": "2026-11-11T23:45:08+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 35,
+   "like": 1,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15326,
+   "authors": [
+    {
+     "id": 1050,
+     "name": "ケツバット置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/-TddDoIw1sc"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "⚾️[2026Remake]",
+   "lyrics": "ノートの上で躍る、\n夢を見ない君の字。\n譫言に紛れ嘯いた、\nそれが、救済だと願った。\n縊頚に閉じた雨模様、\n前を見れない儘です。\n\n止め処を知らぬ言葉。\n故に、無色透明の血が、\n頬を伝う色となって、\n帰路に付けなくなった。\n\n恐れを辞さぬ愚者どもが、\n神経を犯してく。\n流れて消えるその呼吸、\n意味を失うようです。\n\n\n私は気にしてない、\n誰も気にしないから。\n蠅の命は軽いもの。\n思い詰める頭が、また。\n冀う翼に杭を、\n打ち付けて嘲った。\n\n意識、言葉の綾に、\n憑りつかれた儘枯れていく。\n明晰を断る所為か、\nごめんねは言えず儘。\n\n流れて消えるその呼吸、\n神経を犯してく。\n恐れを辞さぬ愚者どもが。\n全てバットの所為です。\n\n\n終わりに向かう長針が、\n宵に屠られたまま、\n席を失う形見では、\n全てバットの所為です。\n\n傀儡を抜け出した、\n思い出せやしないな。",
+   "post_time": "2026-11-13T12:59:05.782468+09:00",
+   "upload_time": "2026-11-11T23:50:09+09:00",
+   "is_original": false,
+   "is_joke": true,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 137,
+   "like": 4,
+   "category": "song",
+   "imitates": [
+    5
+   ]
+  },
+  {
+   "id": 15336,
+   "authors": [
+    {
+     "id": 1050,
+     "name": "ケツバット置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/pwTXJ1vCeUk"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "摸倣曲の作り方が一瞬でわかる！【2026最新版】【完全無料講座】byケツバット置き場",
+   "lyrics": "模倣曲とは?\nこの動画を見ているやつは\n知ってるだろ\n\n\nケツバット置き場とは?\n知りません　なにそれ\n\nCXXXII風味に作ってみよう\n\n\n全てバットの所為です。\n\n\nベース\n皆ベース好き？\n打ち込むの苦手\n\n\nドラムとパーカッション\n4つ打ちって良いよね\nCXXXIIのときはパーカッションいれよう\n\n\nいろいろ\n\n説明が雑になってきた\nsaw+vib+EP+guitar+male oh\n\n\nすべあなのアルペジオ(？)\n説明いらないと思う\nこれはアルペジオなのか?\n\n\nボーカル\nボーカルです\n\n\nすべあな三味線\n\n\n夢の中に居るだけでも、\n祭祀が邪魔をしている。\n少しだけ笑っているのなら、\n全てバットの所為です。",
+   "post_time": "2026-11-13T13:35:08.802548+09:00",
+   "upload_time": "2026-11-11T23:55:10+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 115,
+   "like": 5,
+   "category": "song",
+   "imitates": [
+    1306
+   ]
+  },
+  {
+   "id": 15327,
+   "authors": [
+    {
+     "id": 1050,
+     "name": "ケツバット置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/JG-5CJxOhhk"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "全てあなたの細胞です。",
+   "lyrics": "携帯ゲーム機に、\nまつわる話です。\n誰も何も細胞も還しも、\n彼も消えたのです。\n\n何れ、果たしたくはあるけど、\n貴女は成功してますか？\n赤く燃えた彼岸花の芽、\n歪んで枯れてました。\n\n\n雲間から見えてた、\n毒の雨が降った。\n秤にかけ、重さを見ても、\n何も掴めないよ。\n\nあまり、離れたくはないけど、\n帰るのは嫌になりますか？\n青く燃える火車の中、\n全てあなたの所為です。",
+   "post_time": "2026-11-13T13:05:27.265662+09:00",
+   "upload_time": "2026-11-12T00:00:06+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 191,
+   "like": 9,
+   "category": "song",
+   "imitates": [
+    2
+   ]
+  },
+  {
+   "id": 15322,
+   "authors": [
+    {
+     "id": 2724,
+     "name": "全て君達の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/T28-Rq9y2TM"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "ᝐ",
+   "lyrics": "遶ｯ譛ｫ縺ｮ陦ｨ縲∵ｶｲ譎ｶ繧貞叙繧雁?縺励※縲\n縺?◆縺壹ｉ縺ｫ謚輔￡謐ｨ縺ｦ縺ｦ縺ｿ縺溘ｉ縲\n縺吶ｊ謚懊￠縺ｦ縺ｪ縺上↑縺｣縺ｦ縺?∪縺励◆縲\n\n縺ゅ↑縺溘ｒ隕九▽繧√ｋ鬪ｸ鬪ｨ縺後?\n縺ゅ↑縺溘ｒ隕九▽縺代ｋ縺ｨ蜿ｫ縺ｳ縺ｾ縺励◆縲\n譛ｱ濶ｲ縺ｫ蝪励ｌ縺溯ｷ｡縺後?\n辯?∴縺ｦ縺?◆縲\n\n莠疲怦縺ｫ縺ｪ繧句燕縺ｫ縲\n菴懊▲縺溷崋菴薙ｒ縲\n鬟溘∋繧九％縺ｨ縺悟?譚･辟｡縺?ｧ倥↓縲\n菴募?縺矩國縺励※縺?◆縲\n\n縺ゅ↑縺溘ｒ隕九▽繧√ｋ鬪ｸ鬪ｨ縺後?\n縺ゅ↑縺溘ｒ隕九▽縺代ｋ縺ｨ蜿ｫ繧薙□縲\n驕阪￥霍｡縺ｯ縲\n蜈ｨ縺ｦ蜷幃＃縺ｮ謇?轤ｺ縺ｧ縺吶?",
+   "post_time": "2026-11-12T01:03:15.532110+09:00",
+   "upload_time": "2026-11-12T00:50:54+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 76,
+   "like": 7,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15339,
+   "authors": [
+    {
+     "id": 3780,
+     "name": "pe-pe12"
+    }
+   ],
+   "url": [
+    "https://youtu.be/u_-VLiUNPew"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "朧",
+   "lyrics": "霞む空を見上げても、\n月は見えないのですから。\n\n\n薄ら香る孤影の跡を、\n辿り歩く導かれるまま。\nいずれ明星に近付いては、\nその身ごと崩れるでしょう。\n\n何度、言葉を翻したか？\n数え切れないほどに。\n一度溢した覆水、\n盆に返らず。\n\n終わりを迎えた長七度、\nいつか会える事を願うが、\n霞む空を見上げても、\n月は見えないのですから。\n\n\n此処に居た███も、\n忘れて仕舞うのだろう。\n悩んだ事も、嬉しい事も、\n全て、全て……\n\n終わりを迎える短三度、\nいつか会える事を願って。\n霞む空を見上げても、\n月は見えないままです。\n\n別れが惜しくなるのは、\n全てあなたの所為です。",
+   "post_time": "2026-11-13T07:52:12.495939+09:00",
+   "upload_time": "2026-11-12T01:57:32+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 38,
+   "like": 2,
+   "category": "song",
+   "imitates": [
+    87
+   ]
+  },
+  {
+   "id": 15346,
+   "authors": [
+    {
+     "id": 3746,
+     "name": "全て魔王の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/cnGAH7QZ4hk"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "なんか奇跡的に1:32で草",
+   "lyrics": "",
+   "post_time": "2026-11-13T19:35:01.030466+09:00",
+   "upload_time": "2026-11-12T12:26:28+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 41,
+   "like": 2,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15337,
+   "authors": [
+    {
+     "id": 1050,
+     "name": "ケツバット置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/02vBtFFo1jk"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "short",
+   "lyrics": "嗚呼、軋轢に囲まれて、\n弱ってばかり。\n本当のことを言えなくて、\n悲しみが蠢いた。\n\n咳も忘れた居場所は、\n気がつけば遠くなる。\n消える傍らこの星、\n忘却されるのでしょう。\n\n\n差し伸べられた泥酔は、\nそのまま棄却され、\n語呂も良くない彼岸花を、\nミリ単位で動かす。\n\n消える傍らこの星、\n気がつけば遠くなる。\n咳も忘れた居場所は、\n全てあなたの所為で。",
+   "post_time": "2026-11-13T13:40:07.854720+09:00",
+   "upload_time": "2026-11-12T23:00:06+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 112,
+   "like": 8,
+   "category": "song",
+   "imitates": [
+    2
+   ]
+  },
+  {
+   "id": 15347,
+   "authors": [
+    {
+     "id": 3762,
+     "name": "全てあなたの欲です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/6z763z61lCU"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "2026 11/13",
+   "lyrics": "",
+   "post_time": "2026-11-13T19:35:01.090687+09:00",
+   "upload_time": "2026-11-13T00:00:10+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 35,
+   "like": 0,
+   "category": "notice",
+   "imitates": []
+  },
+  {
+   "id": 15350,
+   "authors": [
+    {
+     "id": 2170,
+     "name": "ちくわ"
+    }
+   ],
+   "url": [
+    "https://youtu.be/bdxFp87r2ww"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "Average 界隈曲 be like:",
+   "lyrics": "大変申し訳ありませんが、\nこの動画はアップロード者が削除した為、\nご覧になることが出来ません。\nまたの御アクセスをお待ちしております。\n\n(屁)\n\n\n羽毛\n羽毛\n羽毛\n\n\nある時、\n「作曲って感覚で出来るんです」って\n言ったんですよ。\nそしたら相手が\n『あんまそういう事言わない方がいい\n(感覚で)やりたくても出来なかった人が\nキレるから。\n\n気付けてよかったね』って\n言われたけどそいつ\n後日『○○(社会人のマナー的なやつ)の\nやり方自分だけ知ってて\n周り知らなくて\nえ、\nなんで出来るのって反応だったけど\nなんで逆に知らないの？』\n\nお前も同じ事\n思ってんじゃねえか。\n糞ボケがコラあああああああああああああ\n\n\n(屁)",
+   "post_time": "2026-11-14T08:02:47.968766+09:00",
+   "upload_time": "2026-11-13T18:00:18+09:00",
+   "is_original": true,
+   "is_joke": true,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 77,
+   "like": 5,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15348,
+   "authors": [
+    {
+     "id": 2738,
+     "name": "全て怏々の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/KG3a8x8-RjM"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "↪",
+   "lyrics": "揺れた\n繰れた\n触れた\n世界が跡を残した。\n嘘だ\n嘘だ\n嘘が\n塞いだ\n欠いた部屋で\n遠野\n\nイ\nキが過ぎて\n知れた未来も\n答えも\n嘘ばかり！\n\n揺れた\n繰れた\n触れた\n世界が跡を残した。\n嘘だ\n嘘だ\n嘘が\n塞いだ\n欠いた部屋で\n遠野",
+   "post_time": "2026-11-13T22:50:24.242109+09:00",
+   "upload_time": "2026-11-13T20:00:08+09:00",
+   "is_original": false,
+   "is_joke": true,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 78,
+   "like": 10,
+   "category": "song",
+   "imitates": [
+    2
+   ]
+  },
+  {
+   "id": 15397,
+   "authors": [
+    {
+     "id": 89,
+     "name": "あなたの所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/ykf-DTTn7aI"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "🤗",
+   "lyrics": "",
+   "post_time": "2026-11-18T16:33:45.771861+09:00",
+   "upload_time": "2026-11-13T23:38:15+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 42,
+   "like": 5,
+   "category": "offv",
+   "imitates": []
+  },
+  {
+   "id": 15398,
+   "authors": [
+    {
+     "id": 89,
+     "name": "あなたの所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/Sed97WYoNRY"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "離倫 trohs",
+   "lyrics": "",
+   "post_time": "2026-11-18T16:33:45.810345+09:00",
+   "upload_time": "2026-11-13T23:45:40+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 28,
+   "like": 0,
+   "category": "offv",
+   "imitates": []
+  },
+  {
+   "id": 15399,
+   "authors": [
+    {
+     "id": 89,
+     "name": "あなたの所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/fzCnerpw6nU"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "遊浮",
+   "lyrics": "",
+   "post_time": "2026-11-18T16:33:45.846480+09:00",
+   "upload_time": "2026-11-13T23:57:23+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 26,
+   "like": 1,
+   "category": "offv",
+   "imitates": []
+  },
+  {
+   "id": 15400,
+   "authors": [
+    {
+     "id": 89,
+     "name": "あなたの所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/smHt7lgJBeg"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "学数",
+   "lyrics": "",
+   "post_time": "2026-11-18T16:33:45.871990+09:00",
+   "upload_time": "2026-11-14T00:04:55+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 55,
+   "like": 1,
+   "category": "offv",
+   "imitates": []
+  },
+  {
+   "id": 15357,
+   "authors": [
+    {
+     "id": 3781,
+     "name": "ramuto"
+    }
+   ],
+   "url": [
+    "https://youtu.be/ns6O_omTHFo"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "名称未設定",
+   "lyrics": "",
+   "post_time": "2026-11-15T15:31:23.531033+09:00",
+   "upload_time": "2026-11-14T00:05:35+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 1639,
+   "like": 85,
+   "category": "otomad",
+   "imitates": [
+    4209
+   ]
+  },
+  {
+   "id": 15402,
+   "authors": [
+    {
+     "id": 875,
+     "name": "全て弱さの所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/GR_xA6lityg"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "i don't even know what this channel is about",
+   "lyrics": "",
+   "post_time": "2026-11-18T16:33:45.956800+09:00",
+   "upload_time": "2026-11-14T00:58:45+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 79,
+   "like": 6,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15369,
+   "authors": [
+    {
+     "id": 2706,
+     "name": "普片"
+    }
+   ],
+   "url": [
+    "https://youtu.be/tcZUNViE_gU"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "晨星落落",
+   "lyrics": "囀りが聞こえてた\nいつもと変わらずに\n寂寥の愚かさも\n無くした筈だった\n\n朝焼けのベルが鳴る\n残影が泣いていた\n\n眠れる夜は、\nとても綺麗で、\n遠い景色が、\n消えていた\n白夜の空が、\n剥がれたのなら、\n明日の声も揺れていた。\n\n\n微睡みの向こうでは\n暗がりに流れてく\n柊の花さえも\n静かに散っていた\n\n無くした標識に\n懐かしく手を振った\n\n見つけたはずの、\n帰り道には、\n綺麗な空は、\nもう無くて\n白夜の空が、\n剥がれたのなら、\n明日の声も揺れていた。\n\n\n昨夜の空に堕ちてた、\n童話の意味すら分からずに、\nだんだんと思いだせず、\nゆるやかにわすれてく。\n\n眠れる夜は、\nとても綺麗で、\n遠い景色が、\n消えていた\n白夜の空が、\n剥がれたのなら、\n明日の声も揺れていた。\n\n見つけたはずの、\n帰り道には、\n綺麗な暃は、\nもう無くて\n白夜の空が、\n剥がれたのなら、\n明日の声も揺れていた。",
+   "post_time": "2026-11-16T00:17:39.406735+09:00",
+   "upload_time": "2026-11-14T18:00:25+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 29,
+   "like": 0,
+   "category": "song",
+   "imitates": [
+    14
+   ]
+  },
+  {
+   "id": 15354,
+   "authors": [
+    {
+     "id": 3769,
+     "name": "全て私の主観です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/Ii_bq7MkD_g"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "⎇",
+   "lyrics": "言わない\n知らない\n要らない\n切らない\n引かない\n聞かない\n散らない\n辞さない\n言わない\n知らない\n要らない\n切らない\n引かない\n聞かない\n散らない\n辞さない",
+   "post_time": "2026-11-14T18:25:27.560403+09:00",
+   "upload_time": "2026-11-14T18:21:06+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 56,
+   "like": 5,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15403,
+   "authors": [
+    {
+     "id": 3746,
+     "name": "全て魔王の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/j9ZdjfjXIPI"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "こだまでしょうか？いいえ、全てあなたの所為です。",
+   "lyrics": "",
+   "post_time": "2026-11-18T16:33:45.972674+09:00",
+   "upload_time": "2026-11-14T19:46:41+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 149,
+   "like": 5,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15404,
+   "authors": [
+    {
+     "id": 2227,
+     "name": "油そば"
+    }
+   ],
+   "url": [
+    "https://youtu.be/VOEPsEjzpiQ"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "1114",
+   "lyrics": "「後悔」なんて言わせないで！\n近づき遠ざけの振舞いで、\n四重の糸を斬らせぬままに、\nこの日を祝いましょう。",
+   "post_time": "2026-11-19T18:54:53.737995+09:00",
+   "upload_time": "2026-11-14T21:15:09+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 32,
+   "like": 4,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15355,
+   "authors": [
+    {
+     "id": 254,
+     "name": "雨傘置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/XGZKE_mDdJc"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "♾️♾️",
+   "lyrics": "揺れた世界の片の際で、\n眩暈は現実を打ち付けて、\n括り付けられた自戒の気が、\n色褪せた紙に響いてて。\n擦れた五尺の時を駆けて、\nしとり、身を顧み続けてる。\n「この命に意味はあるのかな？」\n考えてしまうからさ。\n絡む目の糸、\nあの日空に射止めて、\n何想うの？\n\n空色の空を見ていて、\n零れたのは心。\n群青の髪が色めき、\n黄金目は仄暗く。\n塗られた綠に色めく、\n落葉の上心。\n春望の雨が突き刺す、\n陽だまりはまだ遠く。\n\n\n夢が焦がした意図のカケラ、\n目白押しの日々がぞろぞろと。\n応じられたIFを夢見てる、\n「意味なんてないのだけれどね」\n暇を持てぬ衆人達は、\n「兎にも」「角にも」と言い続ける、\n逃げることを赦されぬのなら、\n塞ぎ込みたくなるけど。\n朽ちて枯れ果て、\n今を見れないからさ、\n走り続け。\n\n冒した怒りも涙も、\nいつか消えるけども。\n明日の見知らぬ旅路が、\n今を只支えてる。\n繋いだ淡い水が指す、\n春風を誘って。\n雨上がりの君を掬う、\n陽だまりはもう少し。\n\n静かさの中、\n暗闇の奥、\n今に晴れの日降り注ぐ、\n全て雨傘の所為。\n\n\n空色の空を見ていて、\n零れたのは心。\n群青の髪が色めき、\n黄金色は仄暗く。\n海色の空を見ていて、\n溢してた心を、\n金色の髪が艶めき、\n輝くその藍色。\n二人がひとつにまとまる、\n心が満たされる。\n陽だまりと暖かい風、\n祝福のようで。\n\n\n喧騒の先、\n日常の中。\n急ぐことも休むことも、\nふわりと生き続ける。",
+   "post_time": "2026-11-15T09:02:12.237126+09:00",
+   "upload_time": "2026-11-14T21:30:08+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 204,
+   "like": 9,
+   "category": "song",
+   "imitates": [
+    6
+   ]
+  },
+  {
+   "id": 15356,
+   "authors": [
+    {
+     "id": 3769,
+     "name": "全て私の主観です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/KGdhFY6COK0"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "⅐",
+   "lyrics": "得て、\n捨てて、\n宛てて、\n冷えて、\n見て、\n触れて、\n捨てて、\n過ぎていく。",
+   "post_time": "2026-11-14T22:51:17.936210+09:00",
+   "upload_time": "2026-11-14T22:46:07+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 247,
+   "like": 5,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15405,
+   "authors": [
+    {
+     "id": 1050,
+     "name": "ケツバット置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/j20ZhvD7WMo"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "shortshort",
+   "lyrics": "雨乞いを待つその姿は、\nとても可愛らしく見えて、\n綺羅びやかな日差しを撮って、\n久しく遠のく?\n霧を飲んだ、\n器を眺め、\n排水を殺しました。\n\nやがて、\n文字にすらなれない、\n不純な動機を、\nこのまま捨て去ってしまえば、\n楽になれるのにな。\n\n欠けたままのチャイムが、\n露とともに消えて失せた、\n全てあなたの所為で。\n\n雨乞いを待つその姿は、",
+   "post_time": "2026-11-19T18:59:59.398333+09:00",
+   "upload_time": "2026-11-14T23:00:09+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 74,
+   "like": 3,
+   "category": "song",
+   "imitates": [
+    3
+   ]
+  },
+  {
+   "id": 15401,
+   "authors": [
+    {
+     "id": 89,
+     "name": "あなたの所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/ZQ1eWr1oesU"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "even if you close your eyes in the hail, the conharmony shall swallow you whole.",
+   "lyrics": "",
+   "post_time": "2026-11-18T16:33:45.909439+09:00",
+   "upload_time": "2026-11-14T23:23:55+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 70,
+   "like": 4,
+   "category": "offv",
+   "imitates": []
+  },
+  {
+   "id": 15380,
+   "authors": [
+    {
+     "id": 89,
+     "name": "あなたの所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/ZPUGEr_U278"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "実虚",
+   "lyrics": "",
+   "post_time": "2026-11-16T11:32:35.619722+09:00",
+   "upload_time": "2026-11-14T23:35:14+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 161,
+   "like": 18,
+   "category": "offv",
+   "imitates": []
+  },
+  {
+   "id": 15353,
+   "authors": [
+    {
+     "id": 2513,
+     "name": "仝て貴方の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/7-dVP3xBvY4"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "幽域 - 仝て貴方の所為です。Remix -",
+   "lyrics": "",
+   "post_time": "2026-11-14T14:49:13.364039+09:00",
+   "upload_time": "2026-11-15T00:00:09+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 3744,
+   "like": 146,
+   "category": "arrange",
+   "imitates": [
+    8594
+   ]
+  },
+  {
+   "id": 15406,
+   "authors": [
+    {
+     "id": 3757,
+     "name": "全てが輝いたようだった。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/WN-eZRG_WJs"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "DSC_0184.AVI",
+   "lyrics": "",
+   "post_time": "2026-11-19T19:01:09.756436+09:00",
+   "upload_time": "2026-11-15T00:00:13+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": true,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 21,
+   "like": 0,
+   "category": "song",
+   "imitates": [
+    1
+   ]
+  },
+  {
+   "id": 15407,
+   "authors": [
+    {
+     "id": 89,
+     "name": "あなたの所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/EL0Cd3SBAIA"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "aegnardyH",
+   "lyrics": "",
+   "post_time": "2026-11-18T16:33:46.068959+09:00",
+   "upload_time": "2026-11-15T00:05:40+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 55,
+   "like": 5,
+   "category": "offv",
+   "imitates": []
+  },
+  {
+   "id": 15408,
+   "authors": [
+    {
+     "id": 2433,
+     "name": "全て偶像の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/9oUrBoE-xBA"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "謝感",
+   "lyrics": "",
+   "post_time": "2026-11-18T16:33:46.108629+09:00",
+   "upload_time": "2026-11-15T00:21:07+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 112,
+   "like": 10,
+   "category": "offv",
+   "imitates": []
+  },
+  {
+   "id": 15374,
+   "authors": [
+    {
+     "id": 3750,
+     "name": "후추置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/nNHfDfKynjs"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "全てあなたの所為です。　ふtq Remix。",
+   "lyrics": "",
+   "post_time": "2026-11-16T07:34:43.845183+09:00",
+   "upload_time": "2026-11-15T01:00:25+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 437,
+   "like": 7,
+   "category": "arrange",
+   "imitates": [
+    5
+   ]
+  },
+  {
+   "id": 15370,
+   "authors": [
+    {
+     "id": 2724,
+     "name": "全て君達の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/2d68xgsgcPo"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "決別",
+   "lyrics": "あなたが伝えた言葉を、\nボクが忘れて終わないように、\nそっと記憶に仕舞い込み、\n言霊に託すのです。\n\nあなたと過ごした時間を、\nボクが忘れて終わないように、\nそっとリズムに閉じ込めて、\n唄を唄い続けた。\n\nあなたと違う運命でも、\nボクはキミと同じ唄を唄うのだ。\n「あなたと別れても、\nキミを忘れないから。」\n\nあなたと僕は進んでいく。\nあなたもボクも終わりを迎えるまで。\n「何時かまた逢えるまで、\nボクは忘れないから。」\n\n「何時か、また会う日まで。」",
+   "post_time": "2026-11-15T15:21:38.856914+09:00",
+   "upload_time": "2026-11-15T04:46:11+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 415,
+   "like": 3,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15363,
+   "authors": [
+    {
+     "id": 3769,
+     "name": "全て私の主観です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/1xCbKLxX-nk"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "⚂",
+   "lyrics": "数回、\n有罪、\n空媒、\n崇拝、\n風采、\n周回、\n流体、\n渋滞。\n幽界、\n球体、\n幽界、\n空在、\n五月蠅い。",
+   "post_time": "2026-11-15T10:47:46.659005+09:00",
+   "upload_time": "2026-11-15T10:41:10+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 24,
+   "like": 1,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15368,
+   "authors": [
+    {
+     "id": 2700,
+     "name": "全てあの子のために。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/EsbJnyANX9I"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "黄昏の向こうでまた逢えたのならば",
+   "lyrics": "茜に染まる帰り道、\nどうしてこんなに寂しいの？\nいつもの角を曲がる度、\n君の声が聞こえた気がした。\n\n何度も季節が巡ろうとも、\n色褪せない日々がある、\nいつかこの悲しみさえも、\n愛おしくおもえるといいな。\n\n君と見上げた\nあの空を眺めて、\n今も心に残る。\n黄昏の向こうで\nまた逢えたのならば、\nあの日の約束を\n忘れない。\n\n\n窓辺に揺れる茜雲、\nあの日と同じ鐘の音、\n変わってゆく街並みで、\n変われない私が一人。\n\nわすれたくないと\nねがうほど\nせんめいになる\nおもかげ\nもどらぬきせつを\nつげるよう\nしずかにこころを\nしめつけた\n\n君と見上げた\nあの空を眺めて、\n懐かしい日々に\n変わるなら、\n黄昏の向こうで\nまた逢えたのならば、\nあの日の約束を\n忘れない。\n\n\n散りゆくあなたの声が、\n過ぎ去る時思い出す。\n幾度願っても消えず、\nけど君に出逢えてよかった。\n\n君と見上げた\nあの空を眺めて、\n懐かしい日々に\n変わるなら、\n黄昏の向こうで\nまた逢えたのならば、\nあの日の約束を\n忘れない。\n\n君と見上げた\nあの空を眺めて、\n懐かしい日々に\n変わるなら、\n黄昏の向こうで\nまた逢えたのならば、\nあの日の約束を\n忘れない。\n\n\n窓辺に揺れる茜雲、\nあの日と同じ鐘の音。",
+   "post_time": "2026-11-15T12:21:09.787148+09:00",
+   "upload_time": "2026-11-15T12:00:08+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 64,
+   "like": 8,
+   "category": "song",
+   "imitates": [
+    14
+   ]
+  },
+  {
+   "id": 15409,
+   "authors": [
+    {
+     "id": 1050,
+     "name": "ケツバット置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/xZYkZ7R1tb8"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "サビだけファミポップⅢになってしまううらうご１枠",
+   "lyrics": "",
+   "post_time": "2026-11-18T16:33:46.132190+09:00",
+   "upload_time": "2026-11-15T20:30:07+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 163,
+   "like": 5,
+   "category": "arrange",
+   "imitates": []
+  },
+  {
+   "id": 15410,
+   "authors": [
+    {
+     "id": 1050,
+     "name": "ケツバット置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/ZZE-qWFWEzY"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "全ては裏で無職。",
+   "lyrics": "",
+   "post_time": "2026-11-18T16:33:46.159899+09:00",
+   "upload_time": "2026-11-15T20:40:09+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 112,
+   "like": 5,
+   "category": "arrange",
+   "imitates": []
+  },
+  {
+   "id": 15371,
+   "authors": [
+    {
+     "id": 3750,
+     "name": "후추置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/iOVIZ0tU6bI"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "_，[short]",
+   "lyrics": "表意文字背後所住宅著的蝸牛\n與殼融為一體的\n一心不亂燃燒著\n一副軀體\n於血液的臨界與淚等待著\n\n河有兩條河岸在這裏\n（縮於隅隈的田地和海水）\n\n某処正在亟切對話\n丟失的體溫\n那骨骼迸裂出一些\n點綫面\n\n在麻雀已然飛去後\n安靜的黃昏\n時不時就斷裂開來\n如死一般",
+   "post_time": "2026-11-16T10:43:51.363037+09:00",
+   "upload_time": "2026-11-15T21:33:28+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 464,
+   "like": 4,
+   "category": "song",
+   "imitates": [
+    2
+   ]
+  },
+  {
+   "id": 15377,
+   "authors": [
+    {
+     "id": 1050,
+     "name": "ケツバット置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/TgEDu7IpJ0k"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "複製されたファイル(3)",
+   "lyrics": "警戒の中で、\n苦しめられる。\nそんなはずが無いと思い込んでたけど、\n向こう側から声がした！\n\n私、\n今　理解できなくて、\n触れているだけの、\n手を離して。\n風化していた、\nあの日々の誇り。\n\nもしかして：言葉が詰まって\nとりとめもなく崩れ落ちていく?\n決意した苛虐すらも、\n二律背反で忘れられるのでしょう?\n\n廻る他責の思案ですら、\n絡まってしょうがなく腐るでしょう。\n掠めた奇跡、\n全てあなたの所為で。",
+   "post_time": "2026-11-16T00:56:51.976987+09:00",
+   "upload_time": "2026-11-15T23:00:08+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 102,
+   "like": 3,
+   "category": "song",
+   "imitates": [
+    2323
+   ]
+  },
+  {
+   "id": 15378,
+   "authors": [
+    {
+     "id": 2388,
+     "name": "全て言葉の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/GcJqajbeczU"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "篝火",
+   "lyrics": "焼きついた指先で、\n言い難いモノを書き遺した。\n「見返る事勿れ」と嘲い、\n彼らが凍った。\n彼らが凍っ了。\nカレらがコヲった。\n彼等是凍了。\n青薔薇が咲誇った。\n霰が偶像った。\n運命が傾斜った。\n絹が豆腐った。\n離別が言葉った。\n\n言わずもがなの旅路が、\n今も脳に焼き付けていった。\n木霊して消える姿すらも、\n拵えられたよ。\n\n己が若さに、\n殺された。\n全て言葉の所為です。\n\nそしてあの人が消えていた。\n垣間見える疎の真夜中。\n愛し、愛されても消えるでしょう。\nあなたがここにいるの。\n\n\n焼きついた指先で、\n黒い砂の上で書き留める。\n弱肉強食に拒みしもの、\n忽ち講じた。\n\n言わずもがなの旅路が、\n蛙の鳴き声を透き通る。\n木霊して消える私すらも、\n死に至るのでしょう。\n\n重力に、\n押し潰された。\n全てみんなの所為です。\n\nそしてあの人が消えていた。\n垣間見える疎の真夜中。\n愛し、愛されても消えるでしょう。\nあなたがここにいるの。\n\n全てを杳としていても、\n弱い体が何れ塵と化すんだ。\n火種によって骨と化す。\nあの人になれなかった。\n\n\n己が若さに、\n殺された。\n全て言葉の所為です。\n\nそしてあの人が消えていた。\n垣間見える疎の真夜中。\n愛し、愛されても消えるでしょう。\nあなたがここにいるの。\n\n篝火が総てを崩して、\n誰もかもを殺していた。",
+   "post_time": "2026-11-16T06:38:06.231330+09:00",
+   "upload_time": "2026-11-15T23:07:08+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 696,
+   "like": 36,
+   "category": "song",
+   "imitates": [
+    6,
+    668,
+    6285
+   ]
+  },
+  {
+   "id": 15390,
+   "authors": [
+    {
+     "id": 3789,
+     "name": "全て鷺葉の作字です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/mHxYen8AoaE",
+    "https://x.com/sagyhq/status/2120489466393485386"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "教育文字 作字",
+   "lyrics": "跳梁した巡回と、\n雷鳴が瓦解して、\n選歌の展開は盛夏の夜、\n文月に見える栄華。\n\n西京を騙る新聞紙、\n自尊は既在、星空。\n\n時速、我々とは月明り、\n意思は洗脳に屈託し。\n長月で岩塩は塩基性、\n魑魅魍魎な世界。\n天秤に理想を乞えば、\n類似と類似が混ざりあう。\n\n\n青空の達磨は平気そう、\n愛鳥と雨雲り。\n欠損は存外靄のようで、\n流星群降る登山。\n\n計画性は東京の夕辺、\n風化していた、貴方と。\n\n爆弾な魂と暗号、\n2分遅れの泡沫は、\n誰かの所為で残響した。\n拒否の波紋と羊羹。\n仮装した問題と暮夜、\n全て鷺葉の作字です。",
+   "post_time": "2026-11-17T14:34:20.179897+09:00",
+   "upload_time": "2026-11-15T23:42:39+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 117,
+   "like": 3,
+   "category": "song",
+   "imitates": [
+    2305
+   ]
+  },
+  {
+   "id": 15376,
+   "authors": [
+    {
+     "id": 1050,
+     "name": "ケツバット置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/oNfawvKXbio"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "頡",
+   "lyrics": "箱の中と外で、絡まり合う矜持。\nまた、不具合が治らなくて、\n関節が外れました。\n\n酸化された磁石、壊しても浮いてるから、\n同化してる操船、不気味に変わる。\n\n来世、何処に行くか?\n横向き、続く永遠に。\n何もないのならばそこで、\n飛び込みましょうか。\n\n運命が聞こえたその日に、\nまたお会い出来たら良いな。\n\n曇り空をかき分けますが、\n夕方には死にますか?\n行く末を見失った。\n何を知りました?\n\n魚が泳いでる、つぶやきのない日々。\nまた、繰り返された時間に、\n蹴ったガラスを押し付ける。\n\nどうかしてる思考、朝焼けは見えないけど、\n抗えども無駄なこと、不適切で\nす。\n\n今世、そこで分かつ、\n栽培は分からない、\n氷を食べても、理解が追いつかないので、\n感電する危機を乗り越え、\n2×8=16の所為です。\n\n曇り空をかき分けますが、\n夕方には死にますか?\n行く末を見失った。\n何を知りました?\n\n気づいてるはずの終わりを告げ、\n覚悟を決めて、飛び込んだのです。\n謂れ達の迷路は、\n途切れずに続く。\n\n曇り空をかき分けますが、\n夕方には死にますか?\n行く末を見失った。\n何を知りました?\n\n曇り空をかき分けますが、\n夕方には死にますか?\n行く末を見失った。\n何を知りました?\nそれは誰ですか?",
+   "post_time": "2026-11-16T00:30:30.011778+09:00",
+   "upload_time": "2026-11-16T00:00:09+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 189,
+   "like": 11,
+   "category": "song",
+   "imitates": [
+    16
+   ]
+  },
+  {
+   "id": 15389,
+   "authors": [
+    {
+     "id": 914,
+     "name": "Liáo理青"
+    },
+    {
+     "id": 3787,
+     "name": "Tempura - Ocha"
+    },
+    {
+     "id": 3788,
+     "name": "lunar_eyes"
+    }
+   ],
+   "url": [
+    "https://youtu.be/mMrDIFQYBNo",
+    "https://consonancesdissonances.bandcamp.com/track/ocha-lunar-eyes"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "(Subeana x Touhou Style)  有◯◯◯   (from 東方百穢渡　〜 Reckless Eloquence Xenagogue.)",
+   "lyrics": "昔昔\n雨が初めて来た時\n強欲と咎とは、神の微かな\nそれから病がやってきて、\n滅んだほら、\n全てあなたの有◯です。\n\nエデンの加護には害させられば\n囚われ人の違命が止まるか\nあの街道が◯調で消え去った\n水は流れ込んで全てが干上がる\n\n忘れ去られし地に\n行きもしない\n床より涙が染み出づる\n囁き、\n恋よ、\n乞いよ、\n「捨てられし者！」\n血月白菊、見えぬでしょう\n\n忘れ去りし記憶に\n誰も行かない\n迷信と塩を投げる愚かさ\n呼びかける、\n痛み、\n悼み、\n「斯くも◯ずる何故」\n覆水盆に返らず。\n\n\n賑やかな場所に\n皆が行きつつ\n紅花火が照り映える夜空に\n呼んだ\n流れ\n長雨\n「何も違わない」\n鬼が三段目で躓いたでしょう。\n\n呼びかけた\n憑くな、付くな\n「全ては儚い」\n所詮、既に賽は投げられた\n\n水路は\n別に\n天に\n有ることじゃ\n無い、\n谷を\n残せば\n汐の\n異変\n伝説が\n澄んでいるか？\n\nエデンの籠庭が医させられば\n囚われ神の遺命を知られた\nあの怪堂の天頂を葬り去った\n水は流れ込めばあたくしの名前は？",
+   "post_time": "2026-11-18T15:31:10.183301+09:00",
+   "upload_time": "2026-11-16T03:00:56+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 813,
+   "like": 56,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15385,
+   "authors": [
+    {
+     "id": 3750,
+     "name": "후추置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/vWTElBWDq10"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "_，",
+   "lyrics": "表意文字背後所住宅著的蝸牛\n與殼融為一體的\n一心不亂燃燒著\n一副軀體\n於血液的臨界與淚等待著\n河有兩條河岸在這裏\n（縮於隅隈的田地和海水）\n\n某処正在亟切對話\n丟失的體溫\n那骨骼迸裂出一些\n點綫面\n在麻雀已然飛去後\n安靜的黃昏\n時不時就斷裂開來\n如死一般\n\n從地殼前至原物的以後\n一五一十闡述著\n情同手足的目光\n閃爍狀態\n蘆葦草與其根也幾乎整個升起\n在夢裏曾見的異世界\n（鐘聲向往天空的一切）\n\n某処正在亟切對話\n丟失的體溫\n那骨骼迸裂出一些\n點綫面\n在麻雀已然飛去後\n安靜的黃昏\n時不時就斷裂開來\n物は物です\n\n某処正在亟切對話\n丟失的體溫\n那骨骼迸裂出一些\n點綫面\n在麻雀已然飛去後\n安靜的黃昏\n物は物です\n\n在那一片茫然的飄香裏\n一切詩便前來了嗎？",
+   "post_time": "2026-11-16T15:36:53.727312+09:00",
+   "upload_time": "2026-11-16T15:22:39+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 27,
+   "like": 1,
+   "category": "song",
+   "imitates": [
+    5
+   ]
+  },
+  {
+   "id": 15387,
+   "authors": [
+    {
+     "id": 3750,
+     "name": "후추置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/9ody0-TrC14"
+   ],
+   "imitateds": [
+    15388
+   ],
+   "prush": null,
+   "title": "耳コピtool使用有，的名称未設定_wave",
+   "lyrics": "",
+   "post_time": "2026-11-16T19:23:36.632590+09:00",
+   "upload_time": "2026-11-16T19:15:24+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 40,
+   "like": 4,
+   "category": "arrange",
+   "imitates": [
+    4209
+   ]
+  },
+  {
+   "id": 15388,
+   "authors": [
+    {
+     "id": 3750,
+     "name": "후추置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/-pXa0N0RMfw"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "耳コピtool使用有，的名称未設定（Jazz ver.）",
+   "lyrics": "",
+   "post_time": "2026-11-16T19:26:25.995065+09:00",
+   "upload_time": "2026-11-16T19:22:11+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 38,
+   "like": 0,
+   "category": "arrange",
+   "imitates": [
+    4209,
+    15387
+   ]
+  },
+  {
+   "id": 15411,
+   "authors": [
+    {
+     "id": 3727,
+     "name": "而してあなたの所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/qamE0ARYiYU"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "DSC_0132.AVI",
+   "lyrics": "",
+   "post_time": "2026-11-19T19:01:47.428232+09:00",
+   "upload_time": "2026-11-17T00:00:00+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": true,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 19,
+   "like": 0,
+   "category": "song",
+   "imitates": [
+    1
+   ]
+  },
+  {
+   "id": 15412,
+   "authors": [
+    {
+     "id": 3727,
+     "name": "而してあなたの所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/8sdChD-Y6uo"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "ⓐ",
+   "lyrics": "",
+   "post_time": "2026-11-18T16:33:46.225561+09:00",
+   "upload_time": "2026-11-17T00:00:02+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 41,
+   "like": 0,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15393,
+   "authors": [
+    {
+     "id": 2365,
+     "name": "乙骨憂太"
+    }
+   ],
+   "url": [
+    "https://youtu.be/dLuv4iwoN4k"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "全てあなたの所為です。",
+   "lyrics": "",
+   "post_time": "2026-11-17T16:33:55.803346+09:00",
+   "upload_time": "2026-11-17T04:29:56+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 65,
+   "like": 2,
+   "category": "otomad",
+   "imitates": [
+    5
+   ]
+  },
+  {
+   "id": 15413,
+   "authors": [
+    {
+     "id": 1209,
+     "name": "全て苛虐な所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/B3cz9WZpyXQ"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "『subetekakonoseidesu』没案②",
+   "lyrics": "",
+   "post_time": "2026-11-18T16:33:46.255343+09:00",
+   "upload_time": "2026-11-17T13:36:12+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 311,
+   "like": 0,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15394,
+   "authors": [
+    {
+     "id": 2742,
+     "name": "全部滅茶苦茶やんけ終わった😭。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/_iPIXcZndVA"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "？？",
+   "lyrics": "如何でしょうかと知らぬ声、\n駁の似合う様相だと、\n嗜好に合わずにその侭。\n横目に見た可逆。\n傲りも\n素性も\n手に負えず、\n楼閣に舞う砂。\n\n綻びも見えず消えた。\n謀り、モミジに見えた火が、\n上辺を曲げ虚を遷す。\n只ならぬ矜持か。\n\n場違いな評価を求めて、\n一喜一憂するのでしょう？\n全て蟒蛇の所為です。",
+   "post_time": "2026-11-18T15:00:05.992444+09:00",
+   "upload_time": "2026-11-17T20:00:10+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 281,
+   "like": 18,
+   "category": "song",
+   "imitates": [
+    3
+   ]
+  },
+  {
+   "id": 15414,
+   "authors": [
+    {
+     "id": 3790,
+     "name": "全て李の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/WRdnl7U0T9k"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "きゃりーぱみゅぱみゅ - ゆめのはじまりんりん (arrange by 李)",
+   "lyrics": "",
+   "post_time": "2026-11-18T16:33:46.279327+09:00",
+   "upload_time": "2026-11-17T22:00:08+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 209,
+   "like": 10,
+   "category": "arrange",
+   "imitates": []
+  }
+ ],
+ "direct_fetch": [
+  {
+   "sheet_row": 2458,
+   "date": "11/14",
+   "title": "模倣月報動画版 #32 2026年10月号",
+   "author": "橘 / 模倣月報",
+   "category": "企画",
+   "video_id": "_UrZgVhagc4",
+   "view": 1301,
+   "youtube_title": "模倣月報動画版 #32 2026年10月号",
+   "youtube_author": "橘 / 模倣月報",
+   "note": "すべ歌詞に未登録のためYouTubeから直接取得（高評価数は取得できない）"
+  },
+  {
+   "sheet_row": 2489,
+   "date": "11/17",
+   "title": "N（Chiptune ver ）",
+   "author": "후추置き場",
+   "category": "アレンジ",
+   "video_id": "oeVmD7qR_ms",
+   "view": 61,
+   "youtube_title": "N（Chiptune ver ）",
+   "youtube_author": "후추置き場",
+   "note": "すべ歌詞に未登録のためYouTubeから直接取得（高評価数は取得できない）"
+  },
+  {
+   "sheet_row": 2490,
+   "date": "11/17",
+   "title": "Œ˘（Chiptune ver .）",
+   "author": "후추置き場",
+   "category": "アレンジ",
+   "video_id": "5bF1UuEc5iA",
+   "view": 47,
+   "youtube_title": "Œ˘（Chiptune ver .）",
+   "youtube_author": "후추置き場",
+   "note": "すべ歌詞に未登録のためYouTubeから直接取得（高評価数は取得できない）"
+  }
+ ],
+ "nenpyo_rows": [
+  {
+   "sheet_row": 2419,
+   "date": "11/11",
+   "title": "K²　耳コピ",
+   "author": "Or_Should_I",
+   "badge": "🍇",
+   "category": "アレンジ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "→K²👤",
+   "url": "https://www.youtube.com/watch?v=O45NtWemBxU",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2420,
+   "date": "11/11",
+   "title": "K²　CXXXIIアレンジ",
+   "author": "Or_Should_I",
+   "badge": "🍇",
+   "category": "アレンジ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "→K²👤",
+   "url": "https://www.youtube.com/watch?v=OXdWxcv4cL4",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2421,
+   "date": "11/11",
+   "title": "茫漠",
+   "author": "全て秋霖の所為です。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "教育枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=freP1Folii4",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2422,
+   "date": "11/11",
+   "title": "猩",
+   "author": "全てあなたの物です。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "本家以外模倣",
+   "motif2": "俤🍇模倣/鵺🔢模倣",
+   "url": "https://www.youtube.com/watch?v=Nl4B8Wo6e3U",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2423,
+   "date": "11/11",
+   "title": "⧰⧰⧰[short]",
+   "author": "全て記録の所為です。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "...枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=vfcMXjtjlhc",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2424,
+   "date": "11/11",
+   "title": "K²（Chiptune ver.）",
+   "author": "후추置き場",
+   "badge": "",
+   "category": "アレンジ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "→K²👤",
+   "url": "https://www.youtube.com/watch?v=rmfoQr4kIF0",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2425,
+   "date": "11/11",
+   "title": "夜の雨音に耳を澄ませば",
+   "author": "この先は行き止まりです。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "名の無い星枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=y8s7v_AURdg",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2426,
+   "date": "11/11",
+   "title": "Œ˘",
+   "author": "subetekakonoseidesu",
+   "badge": "😍",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "K²枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=me8E2KE7iBw",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2427,
+   "date": "11/11",
+   "title": "Œ˘[instrumental]",
+   "author": "全て苛虐な所為です。",
+   "badge": "😍",
+   "category": "オフボ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=sF4guuRfAs8",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2428,
+   "date": "11/11",
+   "title": "A\\И#",
+   "author": "あなたには失望しました。",
+   "badge": "🟦",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=ii-Bcm6KyTk",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2429,
+   "date": "11/11",
+   "title": "⚾️⚾️",
+   "author": "ケツバット置き場",
+   "badge": "🌲",
+   "category": "アレンジ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "→Never Gonna Give You Up",
+   "url": "https://www.youtube.com/watch?v=nSt_NOBqsaA",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2430,
+   "date": "11/11",
+   "title": "【モテたい男子必見】すべあな風編曲のやり方【雑説明】",
+   "author": "ケツバット置き場",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "本家以外模倣",
+   "motif2": "模倣曲の作り方が一瞬で分かる動画🍃模倣",
+   "url": "https://www.youtube.com/watch?v=4YQdQKPd1xI",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2431,
+   "date": "11/11",
+   "title": "yurameki3",
+   "author": "ケツバット置き場",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "...枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=il02gCkzb74",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2432,
+   "date": "11/11",
+   "title": "名称未設定.bat",
+   "author": "ケツバット置き場",
+   "badge": "",
+   "category": "アレンジ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "→名称未設定.txt",
+   "url": "https://www.youtube.com/watch?v=5Q7V55U0Brg",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2433,
+   "date": "11/11",
+   "title": "#sbt34_",
+   "author": "ケツバット置き場",
+   "badge": "",
+   "category": "曲",
+   "title_color": "purple",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=9mEEQhbcCKI",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2434,
+   "date": "11/11",
+   "title": "#kyouheihippai",
+   "author": "ケツバット置き場",
+   "badge": "",
+   "category": "曲",
+   "title_color": "purple",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=Wjzgh7gkzYA",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2435,
+   "date": "11/11",
+   "title": "⚾️[2026Remake]",
+   "author": "ケツバット置き場",
+   "badge": "🌲",
+   "category": "曲",
+   "title_color": "purple",
+   "motif1": ".枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=-TddDoIw1sc",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2436,
+   "date": "11/11",
+   "title": "摸倣曲の作り方が一瞬でわかる！【2026最新版】【完全無料講座】byケツバット置き場",
+   "author": "ケツバット置き場",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "本家以外模倣",
+   "motif2": "模倣曲の作り方が一瞬で分かる動画🍃模倣",
+   "url": "https://www.youtube.com/watch?v=pwTXJ1vCeUk",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2437,
+   "date": "11/11",
+   "title": "全てあなたの細胞です。",
+   "author": "ケツバット置き場",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": ".[short]枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=JG-5CJxOhhk",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2438,
+   "date": "11/11",
+   "title": "short",
+   "author": "ケツバット置き場",
+   "badge": "🌲",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": ".[short]枠",
+   "motif2": "",
+   "url": "https://youtu.be/02vBtFFo1jk",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2439,
+   "date": "11/11",
+   "title": "5m1C-hX9ypc",
+   "author": "伊瀬真梨",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": ".[short]枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=5m1C-hX9ypc",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2440,
+   "date": "11/11",
+   "title": "䴇 piano solo",
+   "author": "見捨てて下さい。",
+   "badge": "",
+   "category": "アレンジ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "→䴇",
+   "url": "https://www.youtube.com/watch?v=ao_3CbmB9rA",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2441,
+   "date": "11/12",
+   "title": "ᝐ",
+   "author": "全て君達の所為です。",
+   "badge": "",
+   "category": "逆再生枠",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=T28-Rq9y2TM",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2442,
+   "date": "11/12",
+   "title": "朧",
+   "author": "pe-pe12\r",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "本家以外模倣",
+   "motif2": "鵺🔢模倣",
+   "url": "https://www.youtube.com/watch?v=u_-VLiUNPew",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2443,
+   "date": "11/12",
+   "title": "なんか奇跡的に1:32で草",
+   "author": "全て魔王の所為です。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=cnGAH7QZ4hk",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2444,
+   "date": "11/13",
+   "title": "↪",
+   "author": "全て怏々の所為です。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": ".[short]枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=KG3a8x8-RjM",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2445,
+   "date": "11/13",
+   "title": "Average 界隈曲 be like:",
+   "author": "ちくわ",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=bdxFp87r2ww",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2446,
+   "date": "11/13",
+   "title": "2026 11/13",
+   "author": "全てあなたの欲です。",
+   "badge": "",
+   "category": "予告",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=6z763z61lCU",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2447,
+   "date": "11/13",
+   "title": "🤗",
+   "author": "あなたの所為です。",
+   "badge": "😽",
+   "category": "オフボ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=ykf-DTTn7aI",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2448,
+   "date": "11/13",
+   "title": "離倫 trohs",
+   "author": "あなたの所為です。",
+   "badge": "😽",
+   "category": "オフボ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=Sed97WYoNRY",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2449,
+   "date": "11/13",
+   "title": "遊浮",
+   "author": "あなたの所為です。",
+   "badge": "😽",
+   "category": "オフボ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=fzCnerpw6nU",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2450,
+   "date": "11/14",
+   "title": "学数",
+   "author": "あなたの所為です。",
+   "badge": "😽",
+   "category": "オフボ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=smHt7lgJBeg",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2451,
+   "date": "11/14",
+   "title": "♾️♾️",
+   "author": "雨傘置き場",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "..枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=XGZKE_mDdJc",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2452,
+   "date": "11/14",
+   "title": "⎇",
+   "author": "全て私の主観です。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=Ii_bq7MkD_g",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2453,
+   "date": "11/14",
+   "title": "⅐",
+   "author": "全て私の主観です。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=KGdhFY6COK0",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2454,
+   "date": "11/14",
+   "title": "even if you close your eyes in the hail, the conharmony shall swallow you whole.",
+   "author": "あなたの所為です。",
+   "badge": "😽+",
+   "category": "オフボ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=ZQ1eWr1oesU",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2455,
+   "date": "11/14",
+   "title": "実虚",
+   "author": "全て蝶々の所為です。",
+   "badge": "🦋😽",
+   "category": "オフボ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=ZPUGEr_U278",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2456,
+   "date": "11/14",
+   "title": "晨星落落",
+   "author": "普片",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "名の無い星枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=tcZUNViE_gU",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2457,
+   "date": "11/14",
+   "title": "名称未設定",
+   "author": "ramuto",
+   "badge": "",
+   "category": "音mad",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "→名称未設定.txt",
+   "url": "https://www.youtube.com/watch?v=ns6O_omTHFo",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2458,
+   "date": "11/14",
+   "title": "模倣月報動画版 #32 2026年10月号",
+   "author": "橘 / 模倣月報",
+   "badge": "❄️️🔢+",
+   "category": "企画",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=_UrZgVhagc4",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2459,
+   "date": "11/14",
+   "title": "i don't even know what this channel is about",
+   "author": "全て弱さの所為です。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=GR_xA6lityg",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2460,
+   "date": "11/14",
+   "title": "こだまでしょうか？いいえ、全てあなたの所為です。",
+   "author": "全て魔王の所為です。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=j9ZdjfjXIPI",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2461,
+   "date": "11/14",
+   "title": "1114",
+   "author": "油そば",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=VOEPsEjzpiQ",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2462,
+   "date": "11/14",
+   "title": "shortshort",
+   "author": "ケツバット置き場",
+   "badge": "🌲",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "..[short]枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=j20ZhvD7WMo",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2463,
+   "date": "11/15",
+   "title": "幽域 - 仝て貴方の所為です。Remix -",
+   "author": "仝て貴方の所為です。",
+   "badge": "🟰",
+   "category": "アレンジ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "→幽域🔚",
+   "url": "https://www.youtube.com/watch?v=7-dVP3xBvY4",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2464,
+   "date": "11/15",
+   "title": "⚂",
+   "author": "全て私の主観です。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "purple",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=1xCbKLxX-nk",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2465,
+   "date": "11/15",
+   "title": "黄昏の向こうでまた逢えたのならば",
+   "author": "全てあの子のために。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "名の無い星枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=EsbJnyANX9I",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2466,
+   "date": "11/15",
+   "title": "決別",
+   "author": "全て君達の所為です。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=2d68xgsgcPo",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2467,
+   "date": "11/15",
+   "title": "篝火",
+   "author": "全て言葉の所為です。",
+   "badge": "😽",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "..枠",
+   "motif2": "千種🍈+模倣/火種🦐模倣",
+   "url": "https://www.youtube.com/watch?v=GcJqajbeczU",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2468,
+   "date": "11/15",
+   "title": "_，[short]",
+   "author": "후추置き場",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": ".[short]枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=iOVIZ0tU6bI",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2469,
+   "date": "11/15",
+   "title": "全てあなたの所為です。　ふtq Remix。",
+   "author": "후추置き場",
+   "badge": "",
+   "category": "アレンジ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "→.👤",
+   "url": "https://www.youtube.com/watch?v=nNHfDfKynjs",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2470,
+   "date": "11/15",
+   "title": "複製されたファイル(3)",
+   "author": "ケツバット置き場",
+   "badge": "🌲",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "本家以外模倣",
+   "motif2": "剽窃[short]💣模倣",
+   "url": "https://www.youtube.com/watch?v=TgEDu7IpJ0k",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2471,
+   "date": "11/15",
+   "title": "教育文字 作字",
+   "author": "全て鷺葉の作字です。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "orange",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=mHxYen8AoaE",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2472,
+   "date": "11/15",
+   "title": "DSC_0184.AVI",
+   "author": "全てが輝いたようだった。",
+   "badge": "",
+   "category": "DSC",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=WN-eZRG_WJs",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2473,
+   "date": "11/15",
+   "title": "aegnardyH",
+   "author": "あなたの所為です。",
+   "badge": "😽🦋",
+   "category": "オフボ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=EL0Cd3SBAIA",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2474,
+   "date": "11/15",
+   "title": "謝感",
+   "author": "全て偶像の所為です。",
+   "badge": "😽+",
+   "category": "オフボ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=9oUrBoE-xBA",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2475,
+   "date": "11/15",
+   "title": "サビだけファミポップⅢになってしまううらうご１枠",
+   "author": "ケツバット置き場",
+   "badge": "",
+   "category": "アレンジ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "→▘(short)7️⃣",
+   "url": "https://www.youtube.com/watch?v=xZYkZ7R1tb8",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2476,
+   "date": "11/15",
+   "title": "全ては裏で無職。",
+   "author": "ケツバット置き場",
+   "badge": "",
+   "category": "アレンジ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "→▘(short)7️⃣",
+   "url": "https://www.youtube.com/watch?v=ZZE-qWFWEzY",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2477,
+   "date": "11/16",
+   "title": "頡",
+   "author": "ケツバット置き場",
+   "badge": "🌲",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "エヌ枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=oNfawvKXbio",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2478,
+   "date": "11/16",
+   "title": "_，",
+   "author": "후추置き場",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": ".枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=vWTElBWDq10",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2479,
+   "date": "11/16",
+   "title": "耳コピtool使用有，的名称未設定_wave",
+   "author": "후추置き場",
+   "badge": "",
+   "category": "アレンジ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "→名称未設定.txt",
+   "url": "https://www.youtube.com/watch?v=9ody0-TrC14",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2480,
+   "date": "11/16",
+   "title": "耳コピtool使用有，的名称未設定（Jazz ver.）",
+   "author": "후추置き場",
+   "badge": "",
+   "category": "アレンジ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "→名称未設定.txt",
+   "url": "https://www.youtube.com/watch?v=-pXa0N0RMfw",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2481,
+   "date": "11/16",
+   "title": "(Subeana x Touhou Style) 有◯◯◯ (from 東方百穢渡　〜 Reckless Eloquence Xenagogue.)",
+   "author": "Tempura - Ocha",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=mMrDIFQYBNo",
+   "url2": "https://consonancesdissonances.bandcamp.com/track/ocha-lunar-eyes",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2482,
+   "date": "11/17",
+   "title": "？？",
+   "author": "全部滅茶苦茶やんけ終わった😭。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "..[short]枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=_iPIXcZndVA",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2483,
+   "date": "11/17",
+   "title": "fonte ignota_00",
+   "author": "n波　∴　失せ知恵、ソナタ萎えて振さ。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://x.com/NM__T_B_S12/status/2122351858169897428",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2484,
+   "date": "11/17",
+   "title": "DSC_0132.AVI",
+   "author": "而してあなたの所為です。",
+   "badge": "",
+   "category": "DSC",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=qamE0ARYiYU",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2485,
+   "date": "11/17",
+   "title": "ⓐ",
+   "author": "而してあなたの所為です。",
+   "badge": "",
+   "category": "逆再生枠",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=8sdChD-Y6uo",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2486,
+   "date": "11/17",
+   "title": "全てあなたの所為です。",
+   "author": "乙骨憂太",
+   "badge": "",
+   "category": "音mad",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "→.👤",
+   "url": "https://www.youtube.com/watch?v=dLuv4iwoN4k",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2487,
+   "date": "11/17",
+   "title": "『subetekakonoseidesu』没案②",
+   "author": "全て苛虐な所為です。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=B3cz9WZpyXQ",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2488,
+   "date": "11/17",
+   "title": "きゃりーぱみゅぱみゅ - ゆめのはじまりんりん (arrange by 李)",
+   "author": "全て李の所為です。",
+   "badge": "",
+   "category": "アレンジ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "→めのはじまりんりん",
+   "url": "https://www.youtube.com/watch?v=WRdnl7U0T9k",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2489,
+   "date": "11/17",
+   "title": "N（Chiptune ver ）",
+   "author": "후추置き場",
+   "badge": "",
+   "category": "アレンジ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "→エヌ👤",
+   "url": "https://www.youtube.com/watch?v=oeVmD7qR_ms",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2490,
+   "date": "11/17",
+   "title": "Œ˘（Chiptune ver .）",
+   "author": "후추置き場",
+   "badge": "",
+   "category": "アレンジ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "→Œ˘😍",
+   "url": "https://www.youtube.com/watch?v=5bF1UuEc5iA",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  }
+ ],
+ "nenpyo_title_colors": {
+  "retrieved_at": {
+   "user_local": "2026-11-20T17:56:59.079+09:00",
+   "user_timezone": "Asia/Tokyo",
+   "utc": "2026-11-20T08:56:59.079Z"
+  },
+  "sheets": [
+   {
+    "data": [
+     {
+      "rowData": [
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 0.94509804,
+             "green": 0.85882354,
+             "red": 0.69803923
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 0.94509804,
+             "green": 0.85882354,
+             "red": 0.69803923
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {},
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {},
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 1,
+             "green": 1,
+             "red": 1
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 0.69411767,
+             "green": 0.81960785,
+             "red": 0.98039216
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 1,
+             "green": 1,
+             "red": 1
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 1,
+             "red": 0.6
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 1,
+             "red": 0.6
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 1,
+             "red": 0.6
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 0.6901961,
+             "green": 0.69803923,
+             "red": 0.9529412
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 0.6901961,
+             "green": 0.69803923,
+             "red": 0.9529412
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 0.6901961,
+             "green": 0.69803923,
+             "red": 0.9529412
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 0.6901961,
+             "green": 0.69803923,
+             "red": 0.9529412
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {},
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 1,
+             "green": 1,
+             "red": 1
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 0.05882353,
+             "green": 0.05882353,
+             "red": 0.05882353
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {},
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 0.6901961,
+             "green": 0.69803923,
+             "red": 0.9529412
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 1,
+             "green": 1,
+             "red": 1
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 0.05882353,
+             "green": 0.05882353,
+             "red": 0.05882353
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 1,
+             "green": 1,
+             "red": 1
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 0.05882353,
+             "green": 0.05882353,
+             "red": 0.05882353
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 0.05882353,
+             "green": 0.05882353,
+             "red": 0.05882353
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 1,
+             "green": 1,
+             "red": 1
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 1,
+             "green": 1,
+             "red": 1
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 1,
+             "red": 0.6
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "green": 0.6,
+             "red": 1
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 0.6901961,
+             "green": 0.69803923,
+             "red": 0.9529412
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "update_history": [
+  {
+   "sheet_row": 2735,
+   "date": "2026/11/11",
+   "who": "あさぎ色25号",
+   "change": "音楽 26 2 歌詞半確定、無眀(short)を追加、すべかし15305まで"
+  },
+  {
+   "sheet_row": 2736,
+   "date": "2026/11/11",
+   "who": "でこぴん",
+   "change": "Œ˘を追加"
+  },
+  {
+   "sheet_row": 2737,
+   "date": "2026/11/12",
+   "who": "でこぴん",
+   "change": "ᝐ、yurameki3、名称未設定.bat、⚾️[2026Remake]、全てあなたの細胞です。を追加"
+  },
+  {
+   "sheet_row": 2738,
+   "date": "2026/11/12",
+   "who": "あさぎ色25号",
+   "change": "⚾️⚾️を追加"
+  },
+  {
+   "sheet_row": 2739,
+   "date": "2026/11/13",
+   "who": "あさぎ色25号",
+   "change": "朧、猩、模倣曲のシンセソロに某曲のピアノソロを使う試み、荳翫ヱを追加、すべかし15342まで"
+  },
+  {
+   "sheet_row": 2740,
+   "date": "2026/11/13",
+   "who": "橘",
+   "change": "２に金枠(達成確認:11/11)"
+  },
+  {
+   "sheet_row": 2741,
+   "date": "2026/11/13",
+   "who": "じじみうむ",
+   "change": "直近の動画を追加"
+  },
+  {
+   "sheet_row": 2742,
+   "date": "2026/11/14",
+   "who": "あさぎ色25号",
+   "change": "Average 界隈曲 be like:を追加、すべかし15348まで"
+  },
+  {
+   "sheet_row": 2743,
+   "date": "2026/11/14",
+   "who": "でこぴん",
+   "change": "⎇、⅐、模倣月報を追加"
+  },
+  {
+   "sheet_row": 2744,
+   "date": "2026/11/15",
+   "who": "でこぴん",
+   "change": "⚂を追加"
+  },
+  {
+   "sheet_row": 2745,
+   "date": "2026/11/15",
+   "who": "あさぎ色25号",
+   "change": "名称未設定、黄昏の向こうでまた逢えたのならばを追加、すべかし15368まで（15349除く）"
+  },
+  {
+   "sheet_row": 2746,
+   "date": "2026/11/16",
+   "who": "あさぎ色25号",
+   "change": "紐⑤몢 ?뱀떊 ?볦엯?덈떎.に金枠、晨星落落、決別、_，[short]、K²（Chiptune ver.）、全てあなたの所為です。　ふtq Remix。、頡、複製されたファイル(3)、実虚を追加、すべかし15377まで"
+  },
+  {
+   "sheet_row": 2747,
+   "date": "2026/11/17",
+   "who": "あさぎ色25号",
+   "change": "紐⑤몢 ?뱀떊 ?볦엯?덈떎.にダイヤ枠、甦生　全てひかりの所為です。×全部自分の所為です。に金枠"
+  },
+  {
+   "sheet_row": 2748,
+   "date": "2026/11/17",
+   "who": "橘",
+   "change": "..のRemixもこっそりここに置いちゃお💕がデカすぎて再生できなかったからmp3で再掲、教育文字 作字を追加"
+  },
+  {
+   "sheet_row": 2749,
+   "date": "2026/11/17",
+   "who": "でこぴん",
+   "change": "？？を追加"
+  }
+ ]
+}
