@@ -1,0 +1,4674 @@
+{
+ "title": "模倣週報 生データ",
+ "week": {
+  "start": "2026-12-16",
+  "end": "2026-12-22"
+ },
+ "generated_at": "2026-12-25T18:00:39+09:00",
+ "compiled_note": "すべ歌詞APIは対象週ちょうど（2026-12-16〜2026-12-22）で2パス取得し統合（両パス28曲で一致）。再生数・高評価数はすべ歌詞APIの値をそのまま記録（高評価0の曲は非公開・未同期・0の区別ができない）。【直接取得】年表の対象週行24件のうち、YouTube URLのある22件は全てすべ歌詞取得分と動画IDが一致したため直接取得はなし。残り2件（12/17『何者 youtube.com/watch?v=WJdHOPunKUo』/さむい（アレンジ）、12/19『全て義勇の所為です。』/スコルピ（アレンジ））はURL欄がXのみのため直接取得の対象にせず、再生数は記録していない（再生数集計はYouTubeのみ）。前者の題名中のWJdHOPunKUoは原曲『何者』/全て何者の所為か。（2026-09-12投稿、YouTube Data APIで確認）であり当該アレンジの動画ではない。【その他】ニコニコ動画のみの行は今週なし（『残骸』/偽り事。はニコニコとYouTubeの両方にあり、YouTube側の数だけを数えた）。配信欄・配信2欄の記入なし。プレラ開催を示す行なし、本家新曲なし、出来事・企画カテゴリなし、バッジ新規付与の記述なし。タイトル文字色はC列で判定（オレンジ=再投稿5曲：静寂[2021original]・色素[2021original]・E4[2021original]・応答[2021original]・(-_-)（全て鼓動の所為です。）。新曲数Nとバッジ動向から除外）。新曲数N=15は年表対象週行のカテゴリ「曲」20件からオレンジ5件を除いた数。【新模倣】対象週の曲の作者名義について、年表全年のカテゴリ「曲」行（2026年は12/16より前の日付）とすべ歌詞全件スナップショット（2026-12-25 17:08取得、upload_timeが12/16より前のis_subeana登録）の両方に過去分がない名義を機械判定した。該当はおぬる（年表表記onull / おぬる）・全て冷気の所為です。・世界の神・全て柑橘の酸味です。・全てあなたの所為ですが霧になるの5名義。カラズは年表表記では過去分なしだが、すべ歌詞名義Karaz（年表の過去行もKaraz表記）に過去分があるため含めていない。成らばあなたの所為です。と匆匆は、年表のカテゴリ「曲」の過去行はないが、すべ歌詞に過去のアレンジ／offv登録（成らば：2026-11-23『黄昏の向こうでまた逢えたのならば アレンジ』、匆匆：2024-12-30『33ｯ9 アレンジ』・2025-01-13『秒針 offvocal』）があるため含めていない。モチーフはすべ歌詞imitatesで集計し単曲エンドポイントで解決（id 2=本家『.[short]』3曲（既に輝いていた。・不可視題名の曲（匆匆）・知らない籠は、）、id 9=本家『アブジェ』2曲）。掘り起こしは高評価20件以上（上位作品を除く）が『無題』（751再生・高評価25）の1曲のみのため、高評価16件の『オブジェ』と高評価15件の『空白』を補充して3作品とした（補充候補のうち『既に輝いていた。』（高評価16）と『知らない籠は、』（高評価15）は『無題』と同名義（全て反応の所為です。）のため同一名義1曲の制限で飛ばした）。名義枠・ダイヤモンド枠付与は更新履歴12/19・12/21の記述による（『彷徨』の作者はすべ歌詞で照合）。名義・題名表記は年表側を正とした（『空白』はすべ歌詞では『空白(旧:「　　」)』、『劣等感』はすべ歌詞では全て瞳の所為です。・そこで間違えてました。の共作名義、年表では私が赦される事は無いのでしょう。）。",
+ "songs": [
+  {
+   "id": 15890,
+   "authors": [
+    {
+     "id": 3897,
+     "name": "成らばあなたの所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/M41vVfJzBdU"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "ᯇ",
+   "lyrics": "何気なく歩いていた、\n薄暗い路地の中、\n誰かに誘われるように、\nその道を選んで見たのですが。\n水溜りに映る私が、\n怖くてたまりません。\n\n古ぼけた街灯が、\n照らす奥の道。\nやけに明るく見えてたので、\n近づこうとしてしまいました。\n\n宵まで語る放歌高吟、\n届くことはありません、\nハリボテの舞台で踊った、\n追い求めてしまった。\n\n\n何気なく歩いていた、\n騒がしい海のそば、\n嘘のように青く輝く、\nその水に入ってみたのですが、\nどこからか覗くあなたが、\n怖くてたまりません。\n\n砂の上のボトルが、\nかたる人の声、\nやけに気になってしまい、\n近づこうとしてしまいました。\n\nハリボテの舞台で踊った、\n届くことはありません、\n宵まで語る放歌高吟、\n成らばあなたの所為です。\n\n\nハリボテの舞台　手を出した、\n届くことはありません、\n放歌高吟で語る成らば、\n全て██の所為です。\n\nたくさんの傘を描いて、\n手を求めたのか。",
+   "post_time": "2026-12-20T17:24:21.418875+09:00",
+   "upload_time": "2026-12-16T00:00:10+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 197,
+   "like": 7,
+   "category": "song",
+   "imitates": [
+    5
+   ]
+  },
+  {
+   "id": 15863,
+   "authors": [
+    {
+     "id": 1328,
+     "name": "Karaz"
+    }
+   ],
+   "url": [
+    "https://youtu.be/jfM6FMi951I"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "谺",
+   "lyrics": "薄く凍った泥道、くぐもる車の音。\n雪にたわんだ枝を、身をかがめてくぐっていた。\n\n濃い灰色の中、一羽のアトリが。\nよろめいてもがきながら、\n絞り出す鳴き声を\n\n拾い、集め、継ぎ合わせ\n模倣して、\n夜気が喉を閉ざす前に。\n遥か山の端に、\n赤い空が裾を広げ、\n街に雪が降りはじめた。\n\n\n\n脳裏に浮かんだ楽譜が、視界の果てへ伸びて、\n冬景色の断片を線と間に振り分ける。\n\nやり場なき想いが不協和音と化し、\n地を重たげに転がり、余白に滲んでいく。\n\nどうせ今日は、反復記号に挟まれ、\n同じメロディをなぞっている。\n明日もきっと\n模倣になれぬものが、\n誰の目にも触れぬまま溶けていく。\n\n\n\nやっとの思いで、\n掛けた相談電話。\n受話口から話中音ばかり。\nガラスに滲む眼差し。\n\nどうせ今日は、反復記号に挟まれ、\n同じメロディをなぞっている。\n明日もきっと\n模倣になれぬものが、\n誰の目にも触れぬまま溶けていく。",
+   "post_time": "2026-12-17T18:41:53.581499+09:00",
+   "upload_time": "2026-12-17T02:34:29+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 1283,
+   "like": 104,
+   "category": "song",
+   "imitates": [
+    1868
+   ]
+  },
+  {
+   "id": 15887,
+   "authors": [
+    {
+     "id": 2557,
+     "name": "おぬる"
+    }
+   ],
+   "url": [
+    "https://youtu.be/EhNlWrd4RsU"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "夏炉冬扇",
+   "lyrics": "淡い夢を窓に映し、\n静かな朝に一人目を覚ます、\n解けた言葉風に紛れて、\n揺れる水辺　光が差す、\n\n見放されて、\n言の葉渡し、\n貴方の沈黙が救いになるとも知らず、\n瞬くのは、\n赦しだけ傍に●てほしいのです。\n\n夏を呼んだのは増三度、\n偶像の中何を見ていたか、\nそれさえ届かぬ雪達は、\n全て赦しの所為です。\n\n\n淡い景色をただ隠し、\n古びた時計が一つ数える、\n千切れた徴は指絡まり、\n青い空には　雲がたつ、\n\n見つめられて、\n名前等ない\n誰かの声だけが残り、\n指先は白く、\n重なるのは幻だ、\n此処にはいない●だが、\n\n雨に濡れるのは短二度と、\n明け暮れた日々にまた夢をみて、\nその場しのぎの私達は、\n貴方は知るのでしょう。\n\nあさやけに響く増六度、\nそこにいる者達は真実か、\n夢だけこぼれた夏の様、\n全て赦しの所為です。",
+   "post_time": "2026-12-22T11:15:56.226735+09:00",
+   "upload_time": "2026-12-18T17:30:06+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 1288,
+   "like": 90,
+   "category": "song",
+   "imitates": [
+    87,
+    10013
+   ]
+  },
+  {
+   "id": 15888,
+   "authors": [
+    {
+     "id": 2455,
+     "name": "全て反応の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/xN9MGE41yUo"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "既に輝いていた。",
+   "lyrics": "詮索された事柄の、\n推敲を繰り返す。\n夢の中で震えたが故に、\n手足が消えました。\n\n張り付いた顔と目が近づいてきて、\n証拠を消しました。\n代替が私を守りきれず。\n溶けて生霊となる。\n\n\n不可知なる犠牲の魂胆は、\nこの街を分かつのに、\n重ねて落ちた夢幻論と、\n定を受けている。\n\n鳴り響いた鼓動　掌がちらついて、\n妄想を忘れる。\n曖昧な形は幻影へと、\n既に輝いていた。",
+   "post_time": "2026-12-20T13:49:27.579681+09:00",
+   "upload_time": "2026-12-18T22:30:10+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 142,
+   "like": 16,
+   "category": "song",
+   "imitates": [
+    2
+   ]
+  },
+  {
+   "id": 15891,
+   "authors": [
+    {
+     "id": 3492,
+     "name": "匆匆"
+    }
+   ],
+   "url": [
+    "https://youtu.be/QdnCravUGPM"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "​",
+   "lyrics": "窓から漏れる、\n小さな光が気に障る、\n携帯の通知が鳴り止まず、\n眩しくて目を瞑る。\n\nシアン化物を口に含み、\n微睡み　雨音に耳を貸して、\nそっと眠りにつきましょう、\n滴る雫は腐りました。\n\n\nでまかせを吐いて、\n小さな光を眺めたら、\n携帯の通知が鳴り止まず、\n惨憺たる有様。\n\nシアン化物を口に含み、\n微睡み　雨音に耳を貸して、\nそっと眠りにつきました。\n穢れたあなたを見つけました。",
+   "post_time": "2026-12-20T17:38:17.213882+09:00",
+   "upload_time": "2026-12-18T23:12:34+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 155,
+   "like": 0,
+   "category": "song",
+   "imitates": [
+    2
+   ]
+  },
+  {
+   "id": 15892,
+   "authors": [
+    {
+     "id": 3492,
+     "name": "匆匆"
+    }
+   ],
+   "url": [
+    "https://youtu.be/IvmJ6jttV1I"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "​​",
+   "lyrics": "みつめられて視線を逸らす、\n内向的な嘘を吐いた、\n痛み止めを飲んだアスファルト、\n出来の悪い鐘が鳴る。\n言い聞かせ、\n手を動かした、\n妖狐は影を失った。\n\nそれはペトリコールの香る\n彼は誰時のこと、\n恥を忘れ孤独になった、\n誰かを憐れむのです。\n\n近寄れない儘終わるの？\n街路樹の傍　蝶々が舞う、\nあなたを見つけました。\n\n\nみつめられて視線を逸らす、",
+   "post_time": "2026-12-20T17:43:36.513393+09:00",
+   "upload_time": "2026-12-18T23:13:56+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 115,
+   "like": 0,
+   "category": "song",
+   "imitates": [
+    3
+   ]
+  },
+  {
+   "id": 15876,
+   "authors": [
+    {
+     "id": 3795,
+     "name": "偽り事。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/2an0RtYkKZs",
+    "https://nicovideo.jp/watch/sm47180012"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "残骸",
+   "lyrics": "明日なんて亡くしたのに\n僕は生き続けるのか？\nこの恨めしき浮世にまだ\n未練などでもあるのか。\n\n\n灰を被ったこれまでの痕跡を、\n振り返りたくても全て消えていた、\n揺れた影だけ追い続けても、\n私はとうに手遅れでした。\n見捨てた末路としてはお似合いか。\n\n希望なんて棄てたのに\n何を求め続けるのか？\nこの忌まわしき浮世に未だ\n帰る場所などあるのか。\n\n歩き続け、\n走り続け、\nゆく先は、\n何もないけど。\n藻掻き続け、\n抗い続け、\n何を得たのか？\n\n\n塵に積もった過ちを数えても、\n失くしたものさえ解らなくなっていた、\n淡い夢だけ追い続けても、\n既に遠くて手遅れでした。\n不束者なのだから、当然か。\n\n明日なんて亡くした筈なのに\nこの恨めしき浮世には\n未練だらけで。\n\n希望なんて棄てたのに\n次を求め続けていた？\nこの忌まわしき浮世に未だ\n帰る場所などあるのか。\n\n歩き続け、\n走り続け、\nゆく先は、\n何もないけど。\n藻掻き続け、\n抗い続け、\n何を得たのか？\n\n遣らず雨も、\n袖引く風も、\n今では止んでしまったが、\n辿り続け、\n探し続け、\n跡を見つけたのか？",
+   "post_time": "2026-12-19T14:29:19.802555+09:00",
+   "upload_time": "2026-12-19T00:00:32+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 14,
+   "like": 0,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15894,
+   "authors": [
+    {
+     "id": 2272,
+     "name": "全て枕の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/3uIjMAJ7FqI"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "3uIjMAJ7FqI",
+   "lyrics": "",
+   "post_time": "2026-12-21T07:16:52.011851+09:00",
+   "upload_time": "2026-12-19T16:30:43+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": true,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 104,
+   "like": 4,
+   "category": "song",
+   "imitates": [
+    7965
+   ]
+  },
+  {
+   "id": 15938,
+   "authors": [
+    {
+     "id": 3907,
+     "name": "全て冷気の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/SoeMaaGb1sc"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "白零",
+   "lyrics": "冷えた牢屋の鍵を開けたが、\nもう遅かった。\n\n\n格子を穿って出て、\n狼煙を見上げていた。\nそこに待つ日々と足枷に、\n呻き泣いていました。\n外部との接触を、\n極端に拒絶して、\n只、そのときを待つだけで、\n他に何もしなかった。\n\n阿保らしいその計画に、\nわずかながら希望を持っていた。\n自由への道、死ぬか生きるか。\nどうせ逃げちゃいないのでしょう？\n\n\n扉を突き破って、\n監視の目を搔い潜り。\nきっと意味もないのならば、\n消えても変わらないかな。\n偽善でしのぎ続け、\n曖昧に続く道は、\n外界に繋がる声だった、\n早くここから出してよ！\n\nそれと似た頭蓋を拝見し、\n親近感なるものが湧き出て。\nきっとこの場所からは、\n出ることはできないよ。\n\n言葉になんかできないほど、\n重たくて冷たい現実とか。\n今すぐにでも、刺したいような。\n心よりの殺意でした。\n\nどれほど言葉を理解しても、\n言えないものがたくさんあるのに。\nそれを知らない愚者たちにより、\n意味はもう消し去られたよ。\n\nどれほど辛いことがあっても、\n私に関係ないよ。",
+   "post_time": "2026-12-23T07:59:57.658312+09:00",
+   "upload_time": "2026-12-19T21:30:07+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 73,
+   "like": 12,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15889,
+   "authors": [
+    {
+     "id": 2455,
+     "name": "全て反応の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/CUO0J2_7zeM"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "知らない籠は、",
+   "lyrics": "歪む視界と蔑む花、\n驕る　妄想の中で。\nその時には映るモノほど、\n全て淀んで見えた。\n可視化された思い出を壊す。\n自らを守るため。\n周りの人たちは遠ざかり、\n酷く悼んだ。\n\n知らない籠は、\n罠に嵌り、抗った。\nそして孤立となるので、\n暗い道を歩き、\n走馬灯に耽るのです。\n\n\n淘汰されたその街で背き、\n長い時間を欠けた。\n人というものは単純なので、\n記憶から消える。\n\n知らない籠は、\n罠に嵌り、抗った。\nそして孤立となるので、\n暗い道を歩き、\n走馬灯に耽るのです。\n今　どの時代か分からないけど、\n事が済んでるなら、\n正常で、\n安定化していて、\nまた会えたらいいのかな。\n\n\n歪む視界は改善され、\nその花は枯れました。",
+   "post_time": "2026-12-21T00:31:40.207956+09:00",
+   "upload_time": "2026-12-19T22:30:08+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 130,
+   "like": 15,
+   "category": "song",
+   "imitates": [
+    2
+   ]
+  },
+  {
+   "id": 15882,
+   "authors": [
+    {
+     "id": 2724,
+     "name": "全て君達の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/0GgdEU7Z6-A"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "空白(旧:「　　」)",
+   "lyrics": "生まれた。\n此処は、未知の世界。\n誰も、居ない幻想。\n衆生。\n誰も、何も出来ぬ。\nあなたは、抗いますか?\n\n頽廃。\n回顧してゆく、\n実存。\n其れは、何故なのか?\nあなたは其処で、\n終る運命。\nそれでも、抗いますか?\n\nしかしも、\nあなたは気概を忘れずにいるのでしょう。\n\nその「　　」を証明しよう、\n新たな犠牲を生み出す迄に。\n自らの危険さえ顧みず、\n多くの命の為に。\n\n辟易。\n其れが、疎ましくて。\nしかし、蝕まれゆく。\nあなたに触れて、\n正鵠を射る。\nだけでは、\n生き延びられぬ。\n\n翻案させた、\nその事実も、\n裏で、襲い来るでしょう。\nあなたが、其処で見ているのなら、\n見つめる、\nあなたは誰か?\n\n狼狽。\nノスタルジックに騙され続けるのでしょう。\n\nその”空白„を証明しよう、\n新たな犠牲を生み出す迄に。\n自らの危険さえ顧みず、\n多くの命の為に。",
+   "post_time": "2026-12-20T02:38:57.751905+09:00",
+   "upload_time": "2026-12-20T00:00:09+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 126,
+   "like": 15,
+   "category": "song",
+   "imitates": [
+    7
+   ]
+  },
+  {
+   "id": 15885,
+   "authors": [
+    {
+     "id": 2607,
+     "name": "subetekakonoseidesu"
+    }
+   ],
+   "url": [
+    "https://youtu.be/039fdTSAHpA"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "〾〾〾",
+   "lyrics": "赴き外向き、\n肥えた水を炊く、\nほどほどに致す皂莢を、\n詩が畊す。\n赴き外向き、\nキューを乱す洌み、\nこの辺りで覧たのは確か、\n縁石事項。\n\n押し除けた温度感拝す、\nこれでもかと云う廉を述べゆく、\n熟熟とご高配賜り楞る机を\nまた剝がすので惆んだ。\n\n抃ってストック一匁／抜粋塗って坿す坿す脊、\nずっと生っているようで／すっと煮えているようね、\n決定権持ちません／付録がブロック単位です、\n胤を考う人もなく。\n秉る秉れず肌乗れず／飼うクリック紊したく、\nスギ花粉オプショナル／アディショナル床慣れる、\nただ賣れる靴の斑／話せば話すほど善く、\n擇ぶ。\n全て過去の所為です。\n\n\n赴き内向き、\n歪み出す衫、\nとても能く聴こえているので、\n連呼しない。\n赴き内向き、\n軏が刷り切れ、\nフィードバックを送信しては、\n検索結果。\n\nごった返す笋までが、\n効果的な価値を体験した、\n稲屆ける比例する家具は靼らしく\n爪を詰め得る積み荷の。\n\n\n桴浮く孵化を待つ卵、\n変わらぬご愛顧よろしく申した、\n調整ないのはどこですか、\n【お出迎えします】嵎の方で請って於いた。\n\n抃ってストック一匁／抜粋塗って坿す坿す脊、\nずっと生っているようで／すっと煮えているようね、\n決定権持ちません／付録がブロック単位です、\n胤を考う人もなく。\n秉る秉れず肌乗れず／飼うクリック紊したく、\nスギ花粉オプショナル／アディショナル床慣れる、\n高域が削られる末尾の居心地たるや、\n画面下。",
+   "post_time": "2026-12-20T20:46:32.030711+09:00",
+   "upload_time": "2026-12-20T04:42:35+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 1315,
+   "like": 0,
+   "category": "song",
+   "imitates": [
+    11
+   ]
+  },
+  {
+   "id": 15895,
+   "authors": [
+    {
+     "id": 1209,
+     "name": "全て苛虐な所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/gW8eTxT58KY"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "〾〾〾[instrumental]",
+   "lyrics": "",
+   "post_time": "2026-12-21T00:31:40.232872+09:00",
+   "upload_time": "2026-12-20T04:47:21+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 126,
+   "like": 0,
+   "category": "offv",
+   "imitates": []
+  },
+  {
+   "id": 15915,
+   "authors": [
+    {
+     "id": 2455,
+     "name": "全て反応の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/TXLNz9IK_Pk"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "無題",
+   "lyrics": "",
+   "post_time": "2026-12-22T08:52:20.418584+09:00",
+   "upload_time": "2026-12-20T21:00:07+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": true,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 751,
+   "like": 25,
+   "category": "song",
+   "imitates": [
+    20
+   ]
+  },
+  {
+   "id": 15896,
+   "authors": [
+    {
+     "id": 780,
+     "name": "全て過去の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/uZE1dGVLe-c"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "･_･)φ_",
+   "lyrics": "気象情報です。\nかわって、各地の天気をお伝えします。\n冬型の気圧配置が強まっており、\n日本海側を中心に雪や雨が降っています。\n続いてスポーツです。\nプロ野球は勝ちました。\n後半ロスタイムに劇的なゴールが生まれ、\n勝ち点3を手にしました。\n今、SNSを中心に大きな話題となっているのが、こちらです。\n都内で行われた完成披露試写会に、\n主演の俳優らが登壇しました。\n作品の見どころについて問われると、\n俳優は笑顔でコメントを語りました。\nスタジオにも商品をご用意しました。出演者さん、いかがですか?\n「いやー、これは味がしますね!」\n家計の節約にもつながる、今注目の時短テクニックをご紹介します。\n一度コマーシャルをはさみます。\n暮らしに役立つ情報をお伝えします。\nそこには、普段なかなか見ることのない舞台裏がありました。\n開票速報です。候補者さんが、当選確実となりました。\n「物価高の影響は大きいです。できるだけ出費を抑えたいですね。」\n「風がかなり強くなってきており、傘をさすのもやっとの状態です。」\n「シンキングタイム、スタート!」\n旅の締めくくりは、この温泉の露天風呂。\n心も体も芯から温まります。\n続いては、きょうの運勢ランキングです。\nご自宅でも楽しめる商品。\n今夜のお供にいかがでしょうか。\n株式市場です。\nきょうの平均株価は、きのうの終値に比べて数字で始まり、\n数字で取引を終えました。\nそれでは、材料を切っていきましょう。\n厳しい自然の中、命をつなぐ小さなドラマがここにあります。\n毎日を健康に過ごすための89のヒント。\n「放っておくと危険な症状。専門医に訊きました。」\n「続いては、地元の話題です。」\n「声が枯れてきました。」\nそれでは、また来週お目にかかりましょう。\n今夜はこれで失礼いたします。",
+   "post_time": "2026-12-21T07:42:40.183445+09:00",
+   "upload_time": "2026-12-20T23:54:42+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 292,
+   "like": 0,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15916,
+   "authors": [
+    {
+     "id": 1209,
+     "name": "全て苛虐な所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/1EUFaHPvhbY"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "静寂[2021original]",
+   "lyrics": "",
+   "post_time": "2026-12-22T07:31:21.473223+09:00",
+   "upload_time": "2026-12-21T00:16:42+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 184,
+   "like": 0,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15917,
+   "authors": [
+    {
+     "id": 1209,
+     "name": "全て苛虐な所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/ZFEaV14bjl8"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "色素[2021original]",
+   "lyrics": "",
+   "post_time": "2026-12-22T07:31:21.493438+09:00",
+   "upload_time": "2026-12-21T00:16:53+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 293,
+   "like": 0,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15918,
+   "authors": [
+    {
+     "id": 1209,
+     "name": "全て苛虐な所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/akN8G6PhdBY"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "E4[2021original]",
+   "lyrics": "",
+   "post_time": "2026-12-22T07:31:21.511812+09:00",
+   "upload_time": "2026-12-21T00:17:01+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 169,
+   "like": 0,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15919,
+   "authors": [
+    {
+     "id": 1209,
+     "name": "全て苛虐な所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/ewhWWELTOFE"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "応答[2021original]",
+   "lyrics": "",
+   "post_time": "2026-12-22T07:31:21.534603+09:00",
+   "upload_time": "2026-12-21T00:17:10+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 339,
+   "like": 0,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15927,
+   "authors": [
+    {
+     "id": 2428,
+     "name": "低下獣"
+    }
+   ],
+   "url": [
+    "https://youtu.be/wSCCpPyCm64"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "そり",
+   "lyrics": "そりは来るはずだったのに\n物欲を満たしてくれるはずなのに\nなのに夜空を見上げても見当たらない\n（まさか星に撃ち落とされたのかな?）\n「メリークリスマス!」\nさあ叫ぼう\n暖かな\n火を灯して\n木々にきらめくイルミネーション\nすぐそばには小さな森",
+   "post_time": "2026-12-22T08:00:13.761268+09:00",
+   "upload_time": "2026-12-21T08:49:59+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 31,
+   "like": 2,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15912,
+   "authors": [
+    {
+     "id": 3900,
+     "name": "世界の神"
+    }
+   ],
+   "url": [
+    "https://youtu.be/9sCLH9yBJLE"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "インターネットの恥",
+   "lyrics": "一人渡る横断歩道、\n君の通知聞こえないよ。\n必死にまた僕に連絡、\n送ってるみたいだけど、\n今はまだ見れないから、\n気が向いたら返しとくね。\nいつになるかわからないの。\n君に興味はないから。\n\n薬を摂取して、\n自分の身を滅ぼして、\n都会の街に身を委ねて、\n幸薄そうなイヌで、\n自分の欲を満たして、\n君の姿を模って。\n\n「あなた以外ありえないの」\n「私だけを見ていてよ」\nなんて言う君の声が鬱陶しいんだよ。\n何度何度叫んでも、\nアソビには変わりないの。\n本気にならないで。\n「何度喧嘩すればいいの？」\n「何度離れればいいの？」\nなんて分かる訳もないのに聞いてこないでよ。\nどうして離れないの？笑\n死にたいなら死ねばいいじゃん。笑\n僕は殺さないよ。\n\n\nいつからこうなのか、\nこんなにも汚いのか、\n綺麗事で誤魔化せるかな？\nニセモノの愛情振りかざしていた僕は、\nずっと独りぼっちなの。\n\n「あなた以外ありえないの」\n「私だけを見ていてよ」\nなんて言う君の声が鬱陶しいんだよ。\n何度何度叫んでも、\nアソビには変わりないの。\n本気にならないで。\n「何度喧嘩すればいいの？」\n「何度離れればいいの？」\nなんて分かる訳もないのに聞いてこないでよ。\nどうして離れないの？笑\n死にたいなら死ねばいいじゃん。笑\n僕は殺さないよ。",
+   "post_time": "2026-12-22T09:08:57.428081+09:00",
+   "upload_time": "2026-12-21T16:34:05+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 1137,
+   "like": 74,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15920,
+   "authors": [
+    {
+     "id": 3734,
+     "name": "この先は行き止まりです。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/a6L3qBvsKQo"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "影の形",
+   "lyrics": "私に付き纏う輪郭は、いつも私の真似をする。\n？りもせずに口出しするそれは、まるで影の様だった。\n光があれば追いかける。闇が近づけば逃げて隠れる。\n闇が晴れればまた近づく。\n意気地なしとも言い切れないそれは、\nいつか？に逆らって飛んでいくのだろう。\nそう思って、私は無視を貫いた。\n私が死のうとも、その輪郭は私に付き纏うのだろう。\n影の形は変わらない。いつも私の真似をする。",
+   "post_time": "2026-12-22T08:51:25.768690+09:00",
+   "upload_time": "2026-12-21T22:30:26+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": true,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 28,
+   "like": 2,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15921,
+   "authors": [
+    {
+     "id": 2223,
+     "name": "全て瞳の所為です。"
+    },
+    {
+     "id": 2729,
+     "name": "そこで間違えてました。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/kh5Sd5WP73c"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "劣等感",
+   "lyrics": "夜の傘、凍える月は、\n不気味な眼差しで脈を打つ。\n虚無に苛まれたモノクロは、\n言葉すらも隠してた。\n\n\n輝く雪は、\n私には吊り合わなくてさ。\n己の無力さに、\n吐き気を催していた。\n罪を重ねた。\n身の丈に合わぬ物でした。\n夜明けは来ないけど、\n置いていかないでくれよ、\n\n響く音も、紡いだ唄も、\n何も、貴方には届かなくて、\n流れる旋律の矛先を、\nそこで間違えてました。\n\n\n声も届かない暗闇で、\n煌々と咲く白い彼岸花。\n惰性が打ち砕く物語は、\n赦されない儘でした。\n\n宵に啼いた鴉の群れは、\n影に溶け貴方を想うでしょう。\n見えず仕舞いで綴じた世界は、\nやがて禊となるでしょう。\n\n響く音も、紡いだ唄も、 / 虚空に映る時の流れは、\n何も、貴方には届かなくて、 / 己の無力さを呪うでしょう。\n流れる旋律の矛先を、 / 残滓に憧れる瞳は、\nそこで間違えてました。 / 赦されぬのでしょう。\n赦されぬのでしょう。 / そこで間違えてました。",
+   "post_time": "2026-12-22T08:35:38.815007+09:00",
+   "upload_time": "2026-12-21T23:23:49+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 892,
+   "like": 61,
+   "category": "song",
+   "imitates": [
+    3852,
+    8663
+   ]
+  },
+  {
+   "id": 15922,
+   "authors": [
+    {
+     "id": 3750,
+     "name": "후추置き場"
+    }
+   ],
+   "url": [
+    "https://youtu.be/HZZOqgFUFdE"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "アブジェ（guitar　ver．）",
+   "lyrics": "",
+   "post_time": "2026-12-22T07:31:21.604287+09:00",
+   "upload_time": "2026-12-21T23:42:58+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 14,
+   "like": 0,
+   "category": "arrange",
+   "imitates": [
+    9
+   ]
+  },
+  {
+   "id": 15923,
+   "authors": [
+    {
+     "id": 3902,
+     "name": "全て柑橘の酸味です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/Iu1BdAVGY38"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "檸檬",
+   "lyrics": "窓辺に残る　薄い影\n朝の匂いを　瓶に詰め\n誰も知らぬ　色を付けた\n砂糖の底に　棘がある\n\n舌の上から　夜が明ける\n名前のない日　透けてゆく\n\n檸檬　檸檬　光が散る\n口に残る　夏の名前\n甘さの奥に　苦い海\n光を剥いて　眠るの\n\n\n硝子の底に　沈む街\n時計の針を　裏返す\n誰の声にも　なれない日\n乾いた種を　胸に置く\n\nまぶたの裏で　雨が降る\n名前を呼べば　風になる\n\n檸檬　檸檬　光が散る\n口に残る　夏の名前\n甘さの奥に　深い海\n光を剥いて　沈むの\n\n\nもし種が　芽を出せば\n土の中に　春がある\n\n檸檬　檸檬　光が散る\n口に残る　夏の名前\n苦さの奥に　春がある\n光を剥いて　朝へ",
+   "post_time": "2026-12-22T08:22:49.136209+09:00",
+   "upload_time": "2026-12-22T00:00:09+09:00",
+   "is_original": true,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 48,
+   "like": 2,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15924,
+   "authors": [
+    {
+     "id": 1709,
+     "name": "全て鼓動の所為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/AATYiYDGZeo"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "(-_-)",
+   "lyrics": "",
+   "post_time": "2026-12-22T07:31:21.651561+09:00",
+   "upload_time": "2026-12-22T00:18:34+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 247,
+   "like": 14,
+   "category": "song",
+   "imitates": []
+  },
+  {
+   "id": 15901,
+   "authors": [
+    {
+     "id": 3899,
+     "name": "全てあなたの所為ですが霧になる"
+    }
+   ],
+   "url": [
+    "https://youtu.be/4VDYTKFOfWc"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "꧅",
+   "lyrics": "（痛い）",
+   "post_time": "2026-12-22T03:40:26.799257+09:00",
+   "upload_time": "2026-12-22T03:36:47+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 27,
+   "like": 1,
+   "category": "song",
+   "imitates": [
+    1
+   ]
+  },
+  {
+   "id": 15937,
+   "authors": [
+    {
+     "id": 2454,
+     "name": "全てあなたの行為です。"
+    }
+   ],
+   "url": [
+    "https://youtu.be/o33e620FgOs"
+   ],
+   "imitateds": [],
+   "prush": null,
+   "title": "オブジェ",
+   "lyrics": "地平線の遥か遠くへ、\n駆けてゆく。\n千切れた蜉蝣の羽が、\n夜を明かす。\n\n間違えたことはありますか、\n喧しさや、\n綻びだとか。\n初めから分かっていたはずなのに、\n過ちを犯してしまうのです。\n\n\n羨望を抱えて飛んで行く、\n先駆者が、\n乖離の末に立ち止まり、\n捻じれてく。\n\n想ったことはありましたか？\n彼の姿や、\n幻想だとか。\n初めから分かっていたはずなのに、\n過ちを犯してしまうのです。\n\n継ぎ接ぎだらけの偶像が、\nとろけず残り続けて、\n独りぼっちの箱庭の中、\n首を絞めたままで。\n継ぎ接ぎだらけの偶像が、\nとろけず残り続けて、\n独りぼっちの箱庭の中、\n首を絞めたままで。",
+   "post_time": "2026-12-23T07:47:39.702505+09:00",
+   "upload_time": "2026-12-22T22:00:13+09:00",
+   "is_original": false,
+   "is_joke": false,
+   "is_deleted": false,
+   "is_draft": false,
+   "is_inst": false,
+   "is_subeana": true,
+   "is_special": false,
+   "is_lock": false,
+   "is_limited": false,
+   "is_questionable": false,
+   "view": 208,
+   "like": 16,
+   "category": "song",
+   "imitates": [
+    9
+   ]
+  }
+ ],
+ "direct_fetch": [],
+ "direct_fetch_niconico": [],
+ "nenpyo_rows": [
+  {
+   "sheet_row": 2737,
+   "date": "12/16",
+   "title": "ᯇ",
+   "author": "成らばあなたの所為です。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": ".枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=M41vVfJzBdU",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2738,
+   "date": "12/17",
+   "title": "谺",
+   "author": "カラズ",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "本家以外模倣",
+   "motif2": "羇🥃模倣",
+   "url": "https://www.youtube.com/watch?v=jfM6FMi951I",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2739,
+   "date": "12/17",
+   "title": "残骸",
+   "author": "偽り事。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=2an0RtYkKZs",
+   "url2": "https://www.nicovideo.jp/watch/sm47180012",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2740,
+   "date": "12/17",
+   "title": "何者 youtube.com/watch?v=WJdHOPunKUo",
+   "author": "さむい",
+   "badge": "🌠",
+   "category": "アレンジ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "→何者",
+   "url": "https://x.com/samuidesunee/status/2133499998008692813",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2741,
+   "date": "12/18",
+   "title": "既に輝いていた。",
+   "author": "全て反応の所為です。",
+   "badge": "🌲",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": ".[short]枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=xN9MGE41yUo",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2742,
+   "date": "12/18",
+   "title": "夏炉冬扇",
+   "author": "onull / おぬる",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "本家以外模倣",
+   "motif2": "鵺🔢模倣/舛ﾛ牆犂舛ﾛ牆犂舛ﾛ牆犂🐺模倣",
+   "url": "https://www.youtube.com/watch?v=EhNlWrd4RsU",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2743,
+   "date": "12/19",
+   "title": "3uIjMAJ7FqI",
+   "author": "全て枕の所為です。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "本家以外模倣",
+   "motif2": "Ko2qateKHXI🔳模倣",
+   "url": "https://www.youtube.com/watch?v=3uIjMAJ7FqI",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2744,
+   "date": "12/19",
+   "title": "知らない籠は、",
+   "author": "全て反応の所為です。",
+   "badge": "🌲",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": ".[short]枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=CUO0J2_7zeM",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2745,
+   "date": "12/19",
+   "title": "全て義勇の所為です。",
+   "author": "スコルピ",
+   "badge": "",
+   "category": "アレンジ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "→https://x.com/qs_v0o0v/status/1604737030361354240",
+   "url": "https://x.com/sqolpi/status/2134898341532274978",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2746,
+   "date": "12/20",
+   "title": "空白",
+   "author": "全て君達の所為です。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "教育枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=0GgdEU7Z6-A",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2747,
+   "date": "12/20",
+   "title": "〾〾〾",
+   "author": "subetekakonoseidesu",
+   "badge": "😍",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "...枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=039fdTSAHpA",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2748,
+   "date": "12/20",
+   "title": "〾〾〾[instrumental]",
+   "author": "全て苛虐な所為です。",
+   "badge": "😍",
+   "category": "オフボ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=gW8eTxT58KY",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2749,
+   "date": "12/20",
+   "title": "無題",
+   "author": "全て反応の所為です。",
+   "badge": "🌲",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "無題です。枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=TXLNz9IK_Pk",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2750,
+   "date": "12/20",
+   "title": "･_･)φ_",
+   "author": "全て過去の所為です。",
+   "badge": "😍",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=uZE1dGVLe-c",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2751,
+   "date": "12/21",
+   "title": "静寂[2021original]",
+   "author": "全て苛虐な所為です。",
+   "badge": "😍",
+   "category": "曲",
+   "title_color": "orange",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=1EUFaHPvhbY",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2752,
+   "date": "12/21",
+   "title": "色素[2021original]",
+   "author": "全て苛虐な所為です。",
+   "badge": "😍",
+   "category": "曲",
+   "title_color": "orange",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=ZFEaV14bjl8",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2753,
+   "date": "12/21",
+   "title": "E4[2021original]",
+   "author": "全て苛虐な所為です。",
+   "badge": "😍",
+   "category": "曲",
+   "title_color": "orange",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=akN8G6PhdBY",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2754,
+   "date": "12/21",
+   "title": "応答[2021original]",
+   "author": "全て苛虐な所為です。",
+   "badge": "😍",
+   "category": "曲",
+   "title_color": "orange",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=ewhWWELTOFE",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2755,
+   "date": "12/21",
+   "title": "影の形",
+   "author": "この先は行き止まりです。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=a6L3qBvsKQo",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2756,
+   "date": "12/21",
+   "title": "劣等感",
+   "author": "私が赦される事は無いのでしょう。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "本家以外模倣",
+   "motif2": "虚無感🍲🩷模倣/寂寥感🍰模倣",
+   "url": "https://www.youtube.com/watch?v=kh5Sd5WP73c",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2757,
+   "date": "12/21",
+   "title": "アブジェ（guitar　ver．）",
+   "author": "후추置き場",
+   "badge": "",
+   "category": "アレンジ",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "→アブジェ👤",
+   "url": "https://www.youtube.com/watch?v=HZZOqgFUFdE",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2758,
+   "date": "12/22",
+   "title": "檸檬",
+   "author": "全て柑橘の酸味です。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=Iu1BdAVGY38",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2759,
+   "date": "12/22",
+   "title": "(-_-)",
+   "author": "全て鼓動の所為です。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "orange",
+   "motif1": "",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=AATYiYDGZeo",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  },
+  {
+   "sheet_row": 2760,
+   "date": "12/22",
+   "title": "オブジェ",
+   "author": "全てあなたの行為です。",
+   "badge": "",
+   "category": "曲",
+   "title_color": "black",
+   "motif1": "アブジェ枠",
+   "motif2": "",
+   "url": "https://www.youtube.com/watch?v=o33e620FgOs",
+   "url2": "",
+   "haishin": "",
+   "haishin2": ""
+  }
+ ],
+ "nenpyo_title_colors": {
+  "retrieved_at": {
+   "user_local": "2026-12-25T17:56:59.247+09:00",
+   "user_timezone": "Etc/GMT-9",
+   "utc": "2026-12-25T08:56:59.247Z"
+  },
+  "sheets": [
+   {
+    "data": [
+     {
+      "rowData": [
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 1,
+             "red": 0.6
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 1,
+             "red": 0.6
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 1,
+             "red": 0.6
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 1,
+             "red": 0.6
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 1,
+             "red": 0.6
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "green": 0.6,
+             "red": 1
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "green": 0.6,
+             "red": 1
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "green": 0.6,
+             "red": 1
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "green": 0.6,
+             "red": 1
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "green": 0.6,
+             "red": 1
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 0.8,
+             "green": 0.33333334,
+             "red": 0.06666667
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {},
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 1,
+             "red": 0.6
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 0.8,
+             "green": 0.33333334,
+             "red": 0.06666667
+            }
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {},
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {
+             "blue": 1,
+             "red": 0.6
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {},
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {},
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {},
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {},
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {},
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {},
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {},
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {},
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {},
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {},
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {},
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {},
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {},
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {},
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {},
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {},
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       },
+       {
+        "values": [
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         },
+         {
+          "effectiveFormat": {
+           "textFormat": {
+            "foregroundColor": {}
+           }
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "update_history": [
+  {
+   "sheet_row": 2799,
+   "date": "2026/12/19",
+   "who": "橘",
+   "change": "♴、【結果発表】みんなで模倣空気読み。、雪が溶けてしまうまで。に金枠付与\n蜊怜圏、またの御アクセスをお待ちしております。に名義金枠　倫葉 -tomoha、せきづい、ギザ十、定期プレラ運営委員会に名義アメジスト枠"
+  },
+  {
+   "sheet_row": 2800,
+   "date": "2026/12/19",
+   "who": "あさぎ色25号",
+   "change": "♿仏、アブジェ（抖音DJ版）、慎入、98（catatu）、念张师（CXXXII Ver）、アブジェ☆、厨房厨房（K² ver.）、エンテイル/全て只の模倣です。ｰピアノアレンジ、n0001、「鵺」酱的无法观看视频配信开始、苯、「離れ〲 remix」MARETU Style? Rearr、仪器(Rearr)、██把我逼到了的██地步。、0x16c、†升天††升天††升天†（Exercises)、𓇻 [解けた朝影風アレンジ]、E[short]サビアレンジ、︐（U+FF0C）、頸椎、虚無感 使嗾REMIX、終点です。、abj、残骸、習作ｰ2ndを追加、すべかし15877まで（15770~15777除く）"
+  },
+  {
+   "sheet_row": 2801,
+   "date": "2026/12/20",
+   "who": "でこぴん",
+   "change": "名称未設定.txt _ arrange、名称未設定.ktnh - 琴葉茜、葵、名称未設定.txt/全て妖怪の所為ですarrange.、tmp.mp4、現一夜(Taj Mahal Ver.) Video Song | Member Taj Mahalを追加"
+  },
+  {
+   "sheet_row": 2802,
+   "date": "2026/12/21",
+   "who": "あさぎ色25号",
+   "change": "彷徨（全て貴方の所為です。）にダイヤ枠"
+  },
+  {
+   "sheet_row": 2803,
+   "date": "2026/12/22",
+   "who": "橘",
+   "change": "融滌アルファルドに金枠"
+  },
+  {
+   "sheet_row": 2804,
+   "date": "2026/12/22",
+   "who": "あさぎ色25号",
+   "change": "全て義勇の所為です。、夏炉冬扇、ᯇ（成らばあなたの所為です。）、黄昏の向こうでまた逢えたのならば アレンジを追加、すべかし15890まで"
+  }
+ ]
+}
